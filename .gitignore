@@ -1,0 +1,8 @@
+data/raw/*.gpkg
+data/raw/metadata.txt
+data/interim/
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+notebooks/*.ipynb
+reports/html/
