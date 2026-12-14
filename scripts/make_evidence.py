@@ -37,6 +37,9 @@ add("Blue-breasted Fairy-wren", "WA wheatbelt (Wyalkatchem)", "dispersal_distanc
     "brooker2002_bbfw_wr",
     "Dispersing females in the largest remnant moved a median straight-line distance of 400 m compared with 3 km for females in the smaller remnants.",
     "Colour-banded 1993-98; median in large remnant 0.4 km")
+add("Blue-breasted Fairy-wren", "WA wheatbelt (Wyalkatchem)", "dispersal_distance", "median female dispersal, largest remnant", 400, "m",
+    "brooker2002_bbfw_wr",
+    "Dispersing females in the largest remnant moved a median straight-line distance of 400 m compared with 3 km for females in the smaller remnants.")
 add("Blue-breasted Fairy-wren", "WA wheatbelt (Wyalkatchem)", "dispersal_distance", "maximum recorded movement (straight line)", 9, "km",
     "brooker2002_bbfw_wr",
     "The furthest recorded movement was 9 km (straight-line distance) or about 14 km by the nearest corridor route.",
@@ -65,7 +68,11 @@ add("Grey Butcherbird", "WA wheatbelt (Buntine-Marchagee)", "occupancy_isolation
     "huggett2004_buntine_marchagee", "Grey Butcherbird 30 0.96 0.328", "Table 6 row; n = 30 records")
 add("Red Wattlebird", "WA wheatbelt (Buntine-Marchagee)", "occupancy_isolation", "weak isolation effect (p = 0.017)", "", "",
     "huggett2004_buntine_marchagee", "Red Wattlebird 23 5.64 0.017", "Table 6 row; n = 23 records")
-add("Galah", "WA wheatbelt", "dispersal_distance", "juveniles found dead: 80% within 20 km; one third within 5 km of natal area", "20 (80%) / 5 (33%)", "km",
+add("Galah", "WA wheatbelt", "dispersal_distance", "juveniles found dead: 80% had travelled <20 km", 20, "km",
+    "rowley1983_galah",
+    "Of galahs marked as juveniles and later found dead, 80% had travelled less than 20 km, whilst one third had remained within 5 km of where they were hatched or netted.",
+    "Band/tag recoveries, biased to shot/killed birds")
+add("Galah", "WA wheatbelt", "dispersal_distance", "juveniles found dead: one third remained within 5 km of natal area", 5, "km",
     "rowley1983_galah",
     "Of galahs marked as juveniles and later found dead, 80% had travelled less than 20 km, whilst one third had remained within 5 km of where they were hatched or netted.",
     "Band/tag recoveries, biased to shot/killed birds")
