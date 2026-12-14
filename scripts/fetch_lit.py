@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Download an open-access PDF into literature/pdf after checking robots.txt; extract text to literature/text.
+"""Download an open-access PDF/HTML article into literature/pdf after checking robots.txt; extract text to literature/text.
 Usage: fetch_lit.py <key> <url>   (key e.g. huggett2004)"""
 import sys, subprocess, urllib.request, urllib.robotparser as rp
 from urllib.parse import urlparse
@@ -19,8 +19,15 @@ if not ok:
 out = ROOT / "literature" / "pdf" / f"{key}.pdf"
 req = urllib.request.Request(url, headers={"User-Agent": UA})
 data = urllib.request.urlopen(req, timeout=60).read()
-if not data.startswith(b"%PDF"):
-    sys.exit(f"not a PDF ({data[:40]!r})")
-out.write_bytes(data)
-subprocess.run(["pdftotext", "-layout", str(out), str(ROOT / "literature" / "text" / f"{key}.txt")], check=True)
+txt = ROOT / "literature" / "text" / f"{key}.txt"
+if data.startswith(b"%PDF"):
+    out.write_bytes(data)
+    subprocess.run(["pdftotext", "-layout", str(out), str(txt)], check=True)
+elif b"<html" in data[:2000].lower() or b"<!doctype html" in data[:200].lower():
+    # open-access HTML article: keep the HTML and a plain-text rendering
+    hd = ROOT / "literature" / "html"; hd.mkdir(exist_ok=True)
+    (hd / f"{key}.html").write_bytes(data)
+    subprocess.run(["pandoc", "-f", "html", "-t", "plain", "--wrap=none", str(hd / f"{key}.html"), "-o", str(txt)], check=True)
+else:
+    sys.exit(f"unrecognised content ({data[:40]!r})")
 print(f"{key}: {len(data)//1024} KB")
