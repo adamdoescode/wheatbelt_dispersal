@@ -131,6 +131,11 @@ add("Red-capped Robin", "arid central Australia", "site_fidelity", "individuals 
     "pascoe2019_site_fidelity", "Red-capped Robin Petroica goodenovii 78 (9) 7 8.9 11.5", "")
 add("Yellow-rumped Thornbill", "arid central Australia", "site_fidelity", "individuals recaptured at same site", "2.5", "%",
     "pascoe2019_site_fidelity", "Yellow-rumped Thornbill Acanthiza chrysorrhoa 40 (1) 1 2.5 2.5", "Low fidelity: more mobile than the other thornbills")
+add("Weebill|Grey Shrike-thrush|Striated Pardalote", "Victoria (Box-Ironbark)", "qualitative_mobility",
+    "classed 'moderate or higher mobility (inconclusive)' by literature + expert opinion", "moderate", "category",
+    "amos2012_plos",
+    "Moderate inconclusive1 Yellow-tufted Honeyeater (Lichenostomus melanops; YTH) Striated Pardalote (Pardalotus striatus; STP) Spotted Pardalote (Pardalotus punctatus; SPP) Grey Shrike-thrush (Colluricincla harmonica: GST) Weebill (Smicornis brevirostris; WB)",
+    "Experts: high resistance only at >=5 km of tree-cover for Grey Shrike-thrush and Weebill (>=2 km for fairy-wrens/yellow robin)")
 # --- Perth / South-West ---
 add("Golden Whistler|Western Thornbill", "Perth (Kings Park)", "matrix_use", "occasional vagrants through suburban matrix", "", "",
     "davis2009_gnangara_avifauna",

@@ -1,0 +1,6 @@
+lit_class,gap_low_m,gap_central_m,gap_high_m,basis
+shrub_sedentary,40,60,120,Blue-breasted Fairy-wren 60 m (Brooker 1999); heath/shrub/mallee birds 60 m (Huggett 2004)
+woodland_sedentary,85,120,270,woodland birds 120 m (Huggett 2004); Grey Shrike-thrush 85 m (Robertson & Radford 2009)
+intermediate,270,500,1500,White-browed Babbler >=270 m (Brooker 1999); upper bound = isolation thresholds 1.2-2.4 km (Huggett 2004)
+mobile,1000,2000,5000,No direct gap data; Galah/Ringneck in all patches (Arnold 1998); Galah juveniles 80% <20 km (Rowley 1983)
+nomadic_aerial,3000,8000,20000,Resident/nomad/migrant status (Chapman & Kealley 2001); no gap data

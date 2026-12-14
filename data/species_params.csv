@@ -1,0 +1,103 @@
+species,guild_placeholder,lit_class,gap_low_m,gap_central_m,gap_high_m,evidence_tier,goldfields_status,sources,n_sites,mean_freq
+Weebill,sedentary,woodland_sedentary,85,120,270,C,resident,amos2012_plos; chapman_kealley2001_kurrawang,17,0.7945725207025517
+Australian Ringneck,intermediate,mobile,1000,2000,5000,B,resident,arnold1998_gimlet; chapman_kealley2001_kurrawang,17,0.6026359502210896
+Galah,mobile,mobile,1000,2000,5000,A,resident,arnold1998_gimlet; chapman_kealley2001_kurrawang; rowley1983_galah,17,0.5638036610792029
+Australian Raven,mobile,mobile,1000,2000,5000,B,,arnold1998_gimlet,17,0.33623328511873407
+Striated Pardalote,sedentary,intermediate,270,500,1500,C,resident,amos2012_plos; chapman_kealley2001_kurrawang; woinarski1989_leafgleaners,16,0.4954189195307616
+Grey Shrike-thrush,sedentary,woodland_sedentary,85,120,270,C,resident,amos2012_plos; chapman_kealley2001_kurrawang; robertson_radford2009_gapcrossing,16,0.36240749747328693
+Red-capped Robin,sedentary,woodland_sedentary,85,120,270,C,resident,chapman_kealley2001_kurrawang; davis2009_gnangara_avifauna; dowling2003_redcappedrobin; pascoe2019_site_fidelity,15,0.26871708798024585
+White-eared Honeyeater,intermediate,intermediate,270,500,1500,D,resident,chapman_kealley2001_kurrawang; davis2009_gnangara_avifauna,14,0.3521928781327278
+Brown Honeyeater,sedentary,nomadic_aerial,3000,8000,20000,D,nomad,chapman_kealley2001_kurrawang; davis2009_gnangara_avifauna,14,0.24229612492770386
+Rufous Whistler,sedentary,woodland_sedentary,85,120,270,E,,,13,0.35033149486590787
+Chestnut-rumped Thornbill,sedentary,shrub_sedentary,40,60,120,C,resident,chapman_kealley2001_kurrawang; pascoe2019_site_fidelity,13,0.32368499696434916
+Grey Butcherbird,intermediate,intermediate,270,500,1500,B,resident,chapman_kealley2001_kurrawang; huggett2004_buntine_marchagee,13,0.2562381073717106
+Grey Fantail,sedentary,woodland_sedentary,85,120,270,E,,,13,0.24104249326921393
+Black-faced Cuckoo-shrike,mobile,nomadic_aerial,3000,8000,20000,D,resident,chapman_kealley2001_kurrawang,13,0.1815309117333409
+Yellow-rumped Thornbill,sedentary,intermediate,270,500,1500,C,resident,chapman_kealley2001_kurrawang; pascoe2019_site_fidelity,12,0.2668910524173682
+Inland Thornbill,sedentary,shrub_sedentary,40,60,120,D,resident,chapman_kealley2001_kurrawang,12,0.22223882355461302
+Singing Honeyeater,intermediate,intermediate,270,500,1500,D,resident,chapman_kealley2001_kurrawang; davis2009_gnangara_avifauna,11,0.1940216508637561
+Red Wattlebird,intermediate,intermediate,270,500,1500,B,resident,chapman_kealley2001_kurrawang; davis2009_gnangara_avifauna; huggett2004_buntine_marchagee,10,0.22412980002453686
+Golden Whistler,sedentary,woodland_sedentary,85,120,270,D,,davis2009_gnangara_avifauna,10,0.16302685618475093
+White-browed Babbler,sedentary,intermediate,270,500,1500,A,resident,brooker1999_dispersal_simulation; cale2002_babbler; chapman_kealley2001_kurrawang,10,0.1353090184669132
+Pied Butcherbird,intermediate,intermediate,270,500,1500,B,resident,arnold1998_gimlet; chapman_kealley2001_kurrawang,9,0.18238852116045098
+Brown Falcon,mobile,nomadic_aerial,3000,8000,20000,E,,,9,0.12699440909967225
+Common Bronzewing,intermediate,mobile,1000,2000,5000,D,nomad,chapman_kealley2001_kurrawang,9,0.11819829293513504
+Brown-headed Honeyeater,intermediate,intermediate,270,500,1500,B,,huggett2004_buntine_marchagee,8,0.16881064841591156
+Australian Magpie,intermediate,intermediate,270,500,1500,A,resident,baker2000_magpie; chapman_kealley2001_kurrawang; rowley2023_magpie_demography,8,0.16857059607059607
+Grey Currawong,intermediate,intermediate,270,500,1500,D,resident,chapman_kealley2001_kurrawang,8,0.14855604921394394
+Crested Bellbird,sedentary,shrub_sedentary,40,60,120,B,resident,chapman_kealley2001_kurrawang; huggett2004_buntine_marchagee,8,0.13214301780091253
+Rainbow Bee-eater,mobile,nomadic_aerial,3000,8000,20000,D,migrant,chapman_kealley2001_kurrawang,8,0.1274389207283944
+Western Gerygone,sedentary,intermediate,270,500,1500,C,,woinarski1989_leafgleaners,7,0.22946973661259376
+Spiny-cheeked Honeyeater,intermediate,intermediate,270,500,1500,D,resident,chapman_kealley2001_kurrawang,7,0.19503750218035934
+Yellow-throated Miner,intermediate,intermediate,270,500,1500,B,resident,arnold1998_gimlet; chapman_kealley2001_kurrawang,7,0.16901811638653744
+Tree Martin,mobile,nomadic_aerial,3000,8000,20000,E,,,7,0.1340319663627934
+Horsfield's Bronze-Cuckoo,mobile,nomadic_aerial,3000,8000,20000,D,migrant,chapman_kealley2001_kurrawang,7,0.10605882838965545
+Wedge-tailed Eagle,mobile,nomadic_aerial,3000,8000,20000,D,nomad,chapman_kealley2001_kurrawang,7,0.07776391528271229
+Elegant Parrot,intermediate,mobile,1000,2000,5000,E,,,6,0.21277056277056275
+Willie Wagtail,intermediate,intermediate,270,500,1500,D,resident,chapman_kealley2001_kurrawang,6,0.11548336653599811
+Australian Owlet-nightjar,intermediate,intermediate,270,500,1500,D,resident,chapman_kealley2001_kurrawang,6,0.07920035130561447
+Jacky Winter,sedentary,woodland_sedentary,85,120,270,D,resident,chapman_kealley2001_kurrawang; davis2009_gnangara_avifauna,5,0.2084274322169059
+Crested Pigeon,intermediate,mobile,1000,2000,5000,B,resident,arnold1998_gimlet; chapman_kealley2001_kurrawang,5,0.14194250194250196
+Varied Sittella,sedentary,woodland_sedentary,85,120,270,E,,,5,0.11885714285714286
+Spotted Pardalote,sedentary,intermediate,270,500,1500,C,,woinarski1989_leafgleaners,5,0.11286446886446885
+White-fronted Honeyeater,intermediate,nomadic_aerial,3000,8000,20000,D,nomad,chapman_kealley2001_kurrawang,5,0.10572893772893774
+Brown Goshawk,mobile,nomadic_aerial,3000,8000,20000,E,,,5,0.10004995004995006
+Emu,mobile,nomadic_aerial,3000,8000,20000,D,nomad,chapman_kealley2001_kurrawang,5,0.07279982006297796
+Pallid Cuckoo,mobile,nomadic_aerial,3000,8000,20000,D,migrant,chapman_kealley2001_kurrawang,4,0.15374391690181163
+Mulga Parrot,intermediate,mobile,1000,2000,5000,D,resident,chapman_kealley2001_kurrawang,4,0.12803862803862803
+Shining Bronze-Cuckoo,mobile,nomadic_aerial,3000,8000,20000,E,,,4,0.09429824561403509
+Carnaby's Black-Cockatoo,mobile,mobile,1000,2000,5000,A,,rycken2023_carnaby; rycken2024_carnaby_movements,3,0.2753216374269006
+Redthroat,sedentary,shrub_sedentary,40,60,120,B,,huggett2004_buntine_marchagee,3,0.19619883040935673
+Regent Parrot,intermediate,mobile,1000,2000,5000,E,,,3,0.12812415654520917
+Silvereye,mobile,nomadic_aerial,3000,8000,20000,E,,,3,0.12495126705653022
+Western Yellow Robin,sedentary,woodland_sedentary,85,120,270,D,,davis2009_gnangara_avifauna,3,0.11997164628743577
+Nankeen Kestrel,mobile,nomadic_aerial,3000,8000,20000,D,nomad,chapman_kealley2001_kurrawang,3,0.09914529914529914
+Little Crow,mobile,mobile,1000,2000,5000,D,resident,chapman_kealley2001_kurrawang,3,0.09365079365079365
+Corella spp,mobile,mobile,1000,2000,5000,A,,smith1992_corella,3,0.06999999999999999
+Australian Wood Duck,mobile,nomadic_aerial,3000,8000,20000,E,,,3,0.050826210826210826
+Magpie-lark,intermediate,nomadic_aerial,3000,8000,20000,D,nomad,chapman_kealley2001_kurrawang,3,0.042729044834307985
+White-winged Triller,mobile,nomadic_aerial,3000,8000,20000,E,,,2,0.32478632478632474
+Little Corella,mobile,mobile,1000,2000,5000,A,,smith1992_corella,2,0.21025641025641026
+Laughing Kookaburra,intermediate,intermediate,270,500,1500,E,,,2,0.20846153846153848
+Splendid Fairy-wren,sedentary,shrub_sedentary,40,60,120,D,resident,chapman_kealley2001_kurrawang,2,0.18333333333333332
+Southern Scrub-robin,sedentary,shrub_sedentary,40,60,120,B,,huggett2004_buntine_marchagee,2,0.16374269005847952
+Yellow-plumed Honeyeater,intermediate,intermediate,270,500,1500,D,resident,chapman_kealley2001_kurrawang,2,0.15333333333333332
+Rufous Songlark,mobile,nomadic_aerial,3000,8000,20000,E,,,2,0.11538461538461539
+Sacred Kingfisher,mobile,nomadic_aerial,3000,8000,20000,E,,,2,0.11333333333333334
+Little Eagle,mobile,nomadic_aerial,3000,8000,20000,D,nomad,chapman_kealley2001_kurrawang,2,0.09808612440191387
+Australian Shelduck,mobile,nomadic_aerial,3000,8000,20000,E,,,2,0.09444444444444444
+Blue-breasted Fairy-wren,sedentary,shrub_sedentary,40,60,120,A,,brooker1997_bbfw_pcb; brooker1999_dispersal_simulation; brooker2002_bbfw_wr,2,0.09298245614035087
+Mistletoebird,sedentary,nomadic_aerial,3000,8000,20000,D,nomad,chapman_kealley2001_kurrawang,2,0.08666666666666667
+Red-tailed Black-Cockatoo,mobile,mobile,1000,2000,5000,E,,,2,0.07179487179487179
+Black-eared Cuckoo,mobile,nomadic_aerial,3000,8000,20000,E,,,2,0.06547619047619047
+Southern Boobook,intermediate,intermediate,270,500,1500,E,,,2,0.05761904761904762
+Australian Hobby,mobile,nomadic_aerial,3000,8000,20000,D,nomad,chapman_kealley2001_kurrawang,2,0.03631578947368421
+Western Corella,mobile,mobile,1000,2000,5000,A,,smith1992_corella,1,0.6
+Scarlet Robin,sedentary,woodland_sedentary,85,120,270,D,,davis2009_gnangara_avifauna,1,0.34
+Purple-gaped Honeyeater,intermediate,intermediate,270,500,1500,E,,,1,0.3157894736842105
+White-cheeked Honeyeater,intermediate,intermediate,270,500,1500,E,,,1,0.24
+Black-faced Woodswallow,mobile,nomadic_aerial,3000,8000,20000,D,resident,chapman_kealley2001_kurrawang,1,0.15384615384615385
+Red-capped Parrot,intermediate,mobile,1000,2000,5000,E,,,1,0.14
+Tawny-crowned Honeyeater,sedentary,woodland_sedentary,85,120,270,E,,,1,0.14
+Pied Honeyeater,mobile,nomadic_aerial,3000,8000,20000,E,,,1,0.1111111111111111
+Shy Heathwren,sedentary,shrub_sedentary,40,60,120,E,,,1,0.10526315789473684
+Western Rosella,intermediate,mobile,1000,2000,5000,E,,,1,0.09090909090909091
+Spotted Harrier,mobile,nomadic_aerial,3000,8000,20000,D,nomad,chapman_kealley2001_kurrawang,1,0.07692307692307693
+White-necked Heron,mobile,nomadic_aerial,3000,8000,20000,E,,,1,0.07692307692307693
+Bronze Cuckoo,mobile,nomadic_aerial,3000,8000,20000,E,,,1,0.06666666666666667
+Fairy Martin,mobile,nomadic_aerial,3000,8000,20000,E,,,1,0.06666666666666667
+Whistling Kite,mobile,nomadic_aerial,3000,8000,20000,E,,,1,0.06666666666666667
+White-fronted Chat,mobile,nomadic_aerial,3000,8000,20000,D,nomad,chapman_kealley2001_kurrawang,1,0.06666666666666667
+White-winged Fairy-wren,sedentary,shrub_sedentary,40,60,120,D,resident,chapman_kealley2001_kurrawang,1,0.06666666666666667
+Dusky Woodswallow,mobile,nomadic_aerial,3000,8000,20000,E,,,1,0.06
+Rock Dove,mobile,nomadic_aerial,3000,8000,20000,E,,,1,0.05555555555555555
+Spotted Nightjar,intermediate,nomadic_aerial,3000,8000,20000,E,,,1,0.05263157894736842
+Tawny Frogmouth,intermediate,intermediate,270,500,1500,D,resident,chapman_kealley2001_kurrawang,1,0.05263157894736842
+Red-backed Kingfisher,mobile,nomadic_aerial,3000,8000,20000,E,,,1,0.05263157894736842
+White-browed Scrubwren,sedentary,shrub_sedentary,40,60,120,E,,,1,0.05263157894736842
+Welcome Swallow,mobile,nomadic_aerial,3000,8000,20000,E,,,1,0.047619047619047616
+Painted Button-quail,sedentary,shrub_sedentary,40,60,120,E,,,1,0.04
+Western Thornbill,sedentary,shrub_sedentary,40,60,120,D,,davis2009_gnangara_avifauna,1,0.04
+Grey Teal,mobile,nomadic_aerial,3000,8000,20000,E,,,1,0.02
+White-tailed Black-Cockatoo spp,mobile,mobile,1000,2000,5000,E,,,1,0.02
+Western Spinebill,sedentary,woodland_sedentary,85,120,270,E,,,1,0.02
