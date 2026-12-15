@@ -6,3 +6,7 @@ __pycache__/
 .ipynb_checkpoints/
 notebooks/*.ipynb
 reports/html/
+literature/pdf/
+literature/html/
+literature/text/
+literature/abstracts/
