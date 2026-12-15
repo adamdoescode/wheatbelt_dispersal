@@ -10,3 +10,4 @@ literature/pdf/
 literature/html/
 literature/text/
 literature/abstracts/
+data/raw/*.xlsm
