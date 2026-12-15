@@ -1,0 +1,981 @@
+Site_ID,common_name,method,detections,surveys,rate,rate_lo,rate_hi
+WAWB 01,Australian Owlet-nightjar,2ha,1,18,0.0556,0.0099,0.2576
+WAWB 01,Australian Raven,2ha,4,18,0.2222,0.09,0.4522
+WAWB 01,Australian Ringneck,2ha,15,18,0.8333,0.6078,0.9416
+WAWB 01,Brown Falcon,2ha,1,18,0.0556,0.0099,0.2576
+WAWB 01,Brown Goshawk,2ha,1,18,0.0556,0.0099,0.2576
+WAWB 01,Chestnut-rumped Thornbill,2ha,10,18,0.5556,0.3372,0.7544
+WAWB 01,Common Bronzewing,2ha,2,18,0.1111,0.031,0.328
+WAWB 01,Crested Bellbird,2ha,1,18,0.0556,0.0099,0.2576
+WAWB 01,Elegant Parrot,2ha,2,18,0.1111,0.031,0.328
+WAWB 01,Galah,2ha,13,18,0.7222,0.4913,0.875
+WAWB 01,Golden Whistler,2ha,1,18,0.0556,0.0099,0.2576
+WAWB 01,Grey Fantail,2ha,4,18,0.2222,0.09,0.4522
+WAWB 01,Grey Shrike-thrush,2ha,4,18,0.2222,0.09,0.4522
+WAWB 01,Inland Thornbill,2ha,3,18,0.1667,0.0584,0.3922
+WAWB 01,Pied Butcherbird,2ha,1,18,0.0556,0.0099,0.2576
+WAWB 01,Red-capped Robin,2ha,3,18,0.1667,0.0584,0.3922
+WAWB 01,Spiny-cheeked Honeyeater,2ha,1,18,0.0556,0.0099,0.2576
+WAWB 01,Striated Pardalote,2ha,8,18,0.4444,0.2456,0.6628
+WAWB 01,Wedge-tailed Eagle,2ha,1,18,0.0556,0.0099,0.2576
+WAWB 01,Weebill,2ha,7,18,0.3889,0.203,0.6138
+WAWB 01,Western Gerygone,2ha,1,18,0.0556,0.0099,0.2576
+WAWB 01,White-browed Babbler,2ha,1,18,0.0556,0.0099,0.2576
+WAWB 01,White-eared Honeyeater,2ha,2,18,0.1111,0.031,0.328
+WAWB 01,Willie Wagtail,2ha,1,18,0.0556,0.0099,0.2576
+WAWB 01,Yellow-rumped Thornbill,2ha,1,18,0.0556,0.0099,0.2576
+WAWB 01,Australian Hobby,500m,2,14,0.1429,0.0401,0.3994
+WAWB 01,Australian Magpie,500m,1,14,0.0714,0.0127,0.3147
+WAWB 01,Australian Owlet-nightjar,500m,2,14,0.1429,0.0401,0.3994
+WAWB 01,Australian Raven,500m,6,14,0.4286,0.2138,0.6741
+WAWB 01,Australian Ringneck,500m,12,14,0.8571,0.6006,0.9599
+WAWB 01,Black-faced Cuckoo-shrike,500m,1,14,0.0714,0.0127,0.3147
+WAWB 01,Brown Goshawk,500m,1,14,0.0714,0.0127,0.3147
+WAWB 01,Brown Honeyeater,500m,1,14,0.0714,0.0127,0.3147
+WAWB 01,Chestnut-rumped Thornbill,500m,6,14,0.4286,0.2138,0.6741
+WAWB 01,Common Bronzewing,500m,1,14,0.0714,0.0127,0.3147
+WAWB 01,Crested Bellbird,500m,2,14,0.1429,0.0401,0.3994
+WAWB 01,Elegant Parrot,500m,3,14,0.2143,0.0757,0.4759
+WAWB 01,Galah,500m,11,14,0.7857,0.5241,0.9243
+WAWB 01,Golden Whistler,500m,1,14,0.0714,0.0127,0.3147
+WAWB 01,Grey Butcherbird,500m,4,14,0.2857,0.1172,0.5465
+WAWB 01,Grey Currawong,500m,1,14,0.0714,0.0127,0.3147
+WAWB 01,Grey Fantail,500m,6,14,0.4286,0.2138,0.6741
+WAWB 01,Grey Shrike-thrush,500m,3,14,0.2143,0.0757,0.4759
+WAWB 01,Inland Thornbill,500m,4,14,0.2857,0.1172,0.5465
+WAWB 01,Little Crow,500m,2,14,0.1429,0.0401,0.3994
+WAWB 01,Mulga Parrot,500m,1,14,0.0714,0.0127,0.3147
+WAWB 01,Pied Butcherbird,500m,7,14,0.5,0.268,0.732
+WAWB 01,Rainbow Bee-eater,500m,4,14,0.2857,0.1172,0.5465
+WAWB 01,Red-capped Robin,500m,7,14,0.5,0.268,0.732
+WAWB 01,Redthroat,500m,2,14,0.1429,0.0401,0.3994
+WAWB 01,Rufous Whistler,500m,3,14,0.2143,0.0757,0.4759
+WAWB 01,Singing Honeyeater,500m,4,14,0.2857,0.1172,0.5465
+WAWB 01,Southern Boobook,500m,2,14,0.1429,0.0401,0.3994
+WAWB 01,Spotted Pardalote,500m,2,14,0.1429,0.0401,0.3994
+WAWB 01,Striated Pardalote,500m,7,14,0.5,0.268,0.732
+WAWB 01,Tree Martin,500m,5,14,0.3571,0.1634,0.6124
+WAWB 01,Varied Sittella,500m,1,14,0.0714,0.0127,0.3147
+WAWB 01,Wedge-tailed Eagle,500m,1,14,0.0714,0.0127,0.3147
+WAWB 01,Weebill,500m,7,14,0.5,0.268,0.732
+WAWB 01,Welcome Swallow,500m,1,14,0.0714,0.0127,0.3147
+WAWB 01,White-eared Honeyeater,500m,1,14,0.0714,0.0127,0.3147
+WAWB 01,White-fronted Honeyeater,500m,2,14,0.1429,0.0401,0.3994
+WAWB 01,Willie Wagtail,500m,1,14,0.0714,0.0127,0.3147
+WAWB 01,Yellow-rumped Thornbill,500m,5,14,0.3571,0.1634,0.6124
+WAWB 01,Yellow-throated Miner,500m,1,14,0.0714,0.0127,0.3147
+WAWB 02,Australian Raven,2ha,2,12,0.1667,0.047,0.448
+WAWB 02,Australian Ringneck,2ha,6,12,0.5,0.2538,0.7462
+WAWB 02,Brown Honeyeater,2ha,2,12,0.1667,0.047,0.448
+WAWB 02,Chestnut-rumped Thornbill,2ha,2,12,0.1667,0.047,0.448
+WAWB 02,Common Bronzewing,2ha,2,12,0.1667,0.047,0.448
+WAWB 02,Elegant Parrot,2ha,1,12,0.0833,0.0149,0.3539
+WAWB 02,Galah,2ha,2,12,0.1667,0.047,0.448
+WAWB 02,Golden Whistler,2ha,1,12,0.0833,0.0149,0.3539
+WAWB 02,Grey Butcherbird,2ha,4,12,0.3333,0.1381,0.6094
+WAWB 02,Grey Shrike-thrush,2ha,1,12,0.0833,0.0149,0.3539
+WAWB 02,Horsfield's Bronze-Cuckoo,2ha,1,12,0.0833,0.0149,0.3539
+WAWB 02,Inland Thornbill,2ha,2,12,0.1667,0.047,0.448
+WAWB 02,Jacky Winter,2ha,5,12,0.4167,0.1933,0.6805
+WAWB 02,Mistletoebird,2ha,1,12,0.0833,0.0149,0.3539
+WAWB 02,Rainbow Bee-eater,2ha,1,12,0.0833,0.0149,0.3539
+WAWB 02,Red-capped Robin,2ha,5,12,0.4167,0.1933,0.6805
+WAWB 02,Rufous Whistler,2ha,4,12,0.3333,0.1381,0.6094
+WAWB 02,Singing Honeyeater,2ha,5,12,0.4167,0.1933,0.6805
+WAWB 02,Striated Pardalote,2ha,6,12,0.5,0.2538,0.7462
+WAWB 02,Tree Martin,2ha,2,12,0.1667,0.047,0.448
+WAWB 02,Weebill,2ha,9,12,0.75,0.4677,0.9111
+WAWB 02,White-eared Honeyeater,2ha,1,12,0.0833,0.0149,0.3539
+WAWB 02,White-fronted Honeyeater,2ha,1,12,0.0833,0.0149,0.3539
+WAWB 02,Willie Wagtail,2ha,1,12,0.0833,0.0149,0.3539
+WAWB 02,Yellow-rumped Thornbill,2ha,2,12,0.1667,0.047,0.448
+WAWB 02,Australian Magpie,500m,1,8,0.125,0.0224,0.4709
+WAWB 02,Australian Raven,500m,2,8,0.25,0.0715,0.5907
+WAWB 02,Australian Ringneck,500m,5,8,0.625,0.3057,0.8632
+WAWB 02,Black-Cockatoo spp,500m,1,8,0.125,0.0224,0.4709
+WAWB 02,Black-faced Cuckoo-shrike,500m,1,8,0.125,0.0224,0.4709
+WAWB 02,Brown Honeyeater,500m,1,8,0.125,0.0224,0.4709
+WAWB 02,Chestnut-rumped Thornbill,500m,2,8,0.25,0.0715,0.5907
+WAWB 02,Common Bronzewing,500m,2,8,0.25,0.0715,0.5907
+WAWB 02,Elegant Parrot,500m,1,8,0.125,0.0224,0.4709
+WAWB 02,Fairy Martin,500m,1,8,0.125,0.0224,0.4709
+WAWB 02,Galah,500m,6,8,0.75,0.4093,0.9285
+WAWB 02,Grey Butcherbird,500m,5,8,0.625,0.3057,0.8632
+WAWB 02,Grey Currawong,500m,1,8,0.125,0.0224,0.4709
+WAWB 02,Grey Fantail,500m,1,8,0.125,0.0224,0.4709
+WAWB 02,Grey Shrike-thrush,500m,3,8,0.375,0.1368,0.6943
+WAWB 02,Horsfield's Bronze-Cuckoo,500m,2,8,0.25,0.0715,0.5907
+WAWB 02,Inland Thornbill,500m,1,8,0.125,0.0224,0.4709
+WAWB 02,Jacky Winter,500m,4,8,0.5,0.2152,0.7848
+WAWB 02,Mistletoebird,500m,1,8,0.125,0.0224,0.4709
+WAWB 02,Pied Butcherbird,500m,2,8,0.25,0.0715,0.5907
+WAWB 02,Rainbow Bee-eater,500m,1,8,0.125,0.0224,0.4709
+WAWB 02,Red Wattlebird,500m,1,8,0.125,0.0224,0.4709
+WAWB 02,Red-capped Robin,500m,6,8,0.75,0.4093,0.9285
+WAWB 02,Red-tailed Black-Cockatoo,500m,1,8,0.125,0.0224,0.4709
+WAWB 02,Regent Parrot,500m,1,8,0.125,0.0224,0.4709
+WAWB 02,Rufous Whistler,500m,4,8,0.5,0.2152,0.7848
+WAWB 02,Singing Honeyeater,500m,2,8,0.25,0.0715,0.5907
+WAWB 02,Spiny-cheeked Honeyeater,500m,4,8,0.5,0.2152,0.7848
+WAWB 02,Splendid Fairy-wren,500m,1,8,0.125,0.0224,0.4709
+WAWB 02,Striated Pardalote,500m,6,8,0.75,0.4093,0.9285
+WAWB 02,Tree Martin,500m,1,8,0.125,0.0224,0.4709
+WAWB 02,Wedge-tailed Eagle,500m,1,8,0.125,0.0224,0.4709
+WAWB 02,Weebill,500m,8,8,1.0,0.6756,1.0
+WAWB 02,White-eared Honeyeater,500m,3,8,0.375,0.1368,0.6943
+WAWB 02,White-fronted Honeyeater,500m,1,8,0.125,0.0224,0.4709
+WAWB 02,Yellow-rumped Thornbill,500m,2,8,0.25,0.0715,0.5907
+WAWB 03,Australian Magpie,2ha,1,13,0.0769,0.0137,0.3331
+WAWB 03,Australian Raven,2ha,3,13,0.2308,0.0818,0.5026
+WAWB 03,Australian Ringneck,2ha,4,13,0.3077,0.1268,0.5763
+WAWB 03,Black-faced Cuckoo-shrike,2ha,5,13,0.3846,0.1771,0.6448
+WAWB 03,Brown Goshawk,2ha,1,13,0.0769,0.0137,0.3331
+WAWB 03,Brown Honeyeater,2ha,1,13,0.0769,0.0137,0.3331
+WAWB 03,Chestnut-rumped Thornbill,2ha,5,13,0.3846,0.1771,0.6448
+WAWB 03,Crested Bellbird,2ha,2,13,0.1538,0.0433,0.4224
+WAWB 03,Crested Pigeon,2ha,4,13,0.3077,0.1268,0.5763
+WAWB 03,Galah,2ha,5,13,0.3846,0.1771,0.6448
+WAWB 03,Golden Whistler,2ha,1,13,0.0769,0.0137,0.3331
+WAWB 03,Grey Shrike-thrush,2ha,2,13,0.1538,0.0433,0.4224
+WAWB 03,Nankeen Kestrel,2ha,1,13,0.0769,0.0137,0.3331
+WAWB 03,Pied Butcherbird,2ha,2,13,0.1538,0.0433,0.4224
+WAWB 03,Red Wattlebird,2ha,1,13,0.0769,0.0137,0.3331
+WAWB 03,Red-capped Robin,2ha,2,13,0.1538,0.0433,0.4224
+WAWB 03,Rufous Songlark,2ha,1,13,0.0769,0.0137,0.3331
+WAWB 03,Singing Honeyeater,2ha,2,13,0.1538,0.0433,0.4224
+WAWB 03,Spiny-cheeked Honeyeater,2ha,2,13,0.1538,0.0433,0.4224
+WAWB 03,Striated Pardalote,2ha,2,13,0.1538,0.0433,0.4224
+WAWB 03,Tree Martin,2ha,1,13,0.0769,0.0137,0.3331
+WAWB 03,Weebill,2ha,6,13,0.4615,0.2321,0.7086
+WAWB 03,Western Gerygone,2ha,2,13,0.1538,0.0433,0.4224
+WAWB 03,White-fronted Honeyeater,2ha,1,13,0.0769,0.0137,0.3331
+WAWB 03,Willie Wagtail,2ha,2,13,0.1538,0.0433,0.4224
+WAWB 03,Yellow-rumped Thornbill,2ha,2,13,0.1538,0.0433,0.4224
+WAWB 03,Australian Raven,500m,2,6,0.3333,0.0968,0.7
+WAWB 03,Australian Ringneck,500m,4,6,0.6667,0.3,0.9032
+WAWB 03,Black-faced Cuckoo-shrike,500m,3,6,0.5,0.1876,0.8124
+WAWB 03,Brown Goshawk,500m,1,6,0.1667,0.0301,0.5635
+WAWB 03,Brown-headed Honeyeater,500m,1,6,0.1667,0.0301,0.5635
+WAWB 03,Chestnut-rumped Thornbill,500m,2,6,0.3333,0.0968,0.7
+WAWB 03,Crested Bellbird,500m,2,6,0.3333,0.0968,0.7
+WAWB 03,Crested Pigeon,500m,1,6,0.1667,0.0301,0.5635
+WAWB 03,Galah,500m,1,6,0.1667,0.0301,0.5635
+WAWB 03,Grey Butcherbird,500m,1,6,0.1667,0.0301,0.5635
+WAWB 03,Grey Shrike-thrush,500m,3,6,0.5,0.1876,0.8124
+WAWB 03,Inland Thornbill,500m,1,6,0.1667,0.0301,0.5635
+WAWB 03,Nankeen Kestrel,500m,1,6,0.1667,0.0301,0.5635
+WAWB 03,Pied Butcherbird,500m,3,6,0.5,0.1876,0.8124
+WAWB 03,Rainbow Bee-eater,500m,1,6,0.1667,0.0301,0.5635
+WAWB 03,Red Wattlebird,500m,2,6,0.3333,0.0968,0.7
+WAWB 03,Red-capped Robin,500m,2,6,0.3333,0.0968,0.7
+WAWB 03,Red-tailed Black-Cockatoo,500m,1,6,0.1667,0.0301,0.5635
+WAWB 03,Singing Honeyeater,500m,3,6,0.5,0.1876,0.8124
+WAWB 03,Spiny-cheeked Honeyeater,500m,2,6,0.3333,0.0968,0.7
+WAWB 03,Striated Pardalote,500m,3,6,0.5,0.1876,0.8124
+WAWB 03,Wedge-tailed Eagle,500m,1,6,0.1667,0.0301,0.5635
+WAWB 03,Weebill,500m,5,6,0.8333,0.4365,0.9699
+WAWB 03,White-eared Honeyeater,500m,1,6,0.1667,0.0301,0.5635
+WAWB 03,White-fronted Honeyeater,500m,1,6,0.1667,0.0301,0.5635
+WAWB 03,Willie Wagtail,500m,1,6,0.1667,0.0301,0.5635
+WAWB 03,Yellow-rumped Thornbill,500m,3,6,0.5,0.1876,0.8124
+WAWB 04,Australian Hobby,2ha,1,12,0.0833,0.0149,0.3539
+WAWB 04,Australian Magpie,2ha,2,12,0.1667,0.047,0.448
+WAWB 04,Australian Raven,2ha,1,12,0.0833,0.0149,0.3539
+WAWB 04,Australian Ringneck,2ha,4,12,0.3333,0.1381,0.6094
+WAWB 04,Black-eared Cuckoo,2ha,1,12,0.0833,0.0149,0.3539
+WAWB 04,Black-faced Cuckoo-shrike,2ha,1,12,0.0833,0.0149,0.3539
+WAWB 04,Brown Falcon,2ha,1,12,0.0833,0.0149,0.3539
+WAWB 04,Brown Goshawk,2ha,1,12,0.0833,0.0149,0.3539
+WAWB 04,Brown-headed Honeyeater,2ha,1,12,0.0833,0.0149,0.3539
+WAWB 04,Chestnut-rumped Thornbill,2ha,8,12,0.6667,0.3906,0.8619
+WAWB 04,Galah,2ha,5,12,0.4167,0.1933,0.6805
+WAWB 04,Grey Butcherbird,2ha,1,12,0.0833,0.0149,0.3539
+WAWB 04,Grey Currawong,2ha,1,12,0.0833,0.0149,0.3539
+WAWB 04,Grey Fantail,2ha,3,12,0.25,0.0889,0.5323
+WAWB 04,Grey Shrike-thrush,2ha,1,12,0.0833,0.0149,0.3539
+WAWB 04,Inland Thornbill,2ha,4,12,0.3333,0.1381,0.6094
+WAWB 04,Little Crow,2ha,1,12,0.0833,0.0149,0.3539
+WAWB 04,Pied Butcherbird,2ha,3,12,0.25,0.0889,0.5323
+WAWB 04,Red-capped Robin,2ha,1,12,0.0833,0.0149,0.3539
+WAWB 04,Redthroat,2ha,3,12,0.25,0.0889,0.5323
+WAWB 04,Rufous Whistler,2ha,3,12,0.25,0.0889,0.5323
+WAWB 04,Singing Honeyeater,2ha,1,12,0.0833,0.0149,0.3539
+WAWB 04,Spiny-cheeked Honeyeater,2ha,1,12,0.0833,0.0149,0.3539
+WAWB 04,Striated Pardalote,2ha,3,12,0.25,0.0889,0.5323
+WAWB 04,Wedge-tailed Eagle,2ha,1,12,0.0833,0.0149,0.3539
+WAWB 04,Weebill,2ha,6,12,0.5,0.2538,0.7462
+WAWB 04,Western Gerygone,2ha,1,12,0.0833,0.0149,0.3539
+WAWB 04,White-browed Babbler,2ha,2,12,0.1667,0.047,0.448
+WAWB 04,Yellow-throated Miner,2ha,1,12,0.0833,0.0149,0.3539
+WAWB 04,Australian Hobby,500m,1,7,0.1429,0.0257,0.5131
+WAWB 04,Australian Magpie,500m,1,7,0.1429,0.0257,0.5131
+WAWB 04,Australian Raven,500m,4,7,0.5714,0.2505,0.8418
+WAWB 04,Australian Ringneck,500m,5,7,0.7143,0.3589,0.9178
+WAWB 04,Black-eared Cuckoo,500m,1,7,0.1429,0.0257,0.5131
+WAWB 04,Black-faced Cuckoo-shrike,500m,1,7,0.1429,0.0257,0.5131
+WAWB 04,Brown Falcon,500m,1,7,0.1429,0.0257,0.5131
+WAWB 04,Chestnut-rumped Thornbill,500m,5,7,0.7143,0.3589,0.9178
+WAWB 04,Common Bronzewing,500m,1,7,0.1429,0.0257,0.5131
+WAWB 04,Corella spp,500m,1,7,0.1429,0.0257,0.5131
+WAWB 04,Crested Bellbird,500m,3,7,0.4286,0.1582,0.7495
+WAWB 04,Emu,500m,1,7,0.1429,0.0257,0.5131
+WAWB 04,Galah,500m,6,7,0.8571,0.4869,0.9743
+WAWB 04,Grey Butcherbird,500m,1,7,0.1429,0.0257,0.5131
+WAWB 04,Grey Currawong,500m,1,7,0.1429,0.0257,0.5131
+WAWB 04,Grey Fantail,500m,2,7,0.2857,0.0822,0.6411
+WAWB 04,Grey Shrike-thrush,500m,3,7,0.4286,0.1582,0.7495
+WAWB 04,Horsfield's Bronze-Cuckoo,500m,1,7,0.1429,0.0257,0.5131
+WAWB 04,Inland Thornbill,500m,4,7,0.5714,0.2505,0.8418
+WAWB 04,Little Crow,500m,1,7,0.1429,0.0257,0.5131
+WAWB 04,Pied Butcherbird,500m,2,7,0.2857,0.0822,0.6411
+WAWB 04,Red-capped Robin,500m,3,7,0.4286,0.1582,0.7495
+WAWB 04,Redthroat,500m,4,7,0.5714,0.2505,0.8418
+WAWB 04,Rufous Whistler,500m,2,7,0.2857,0.0822,0.6411
+WAWB 04,Singing Honeyeater,500m,1,7,0.1429,0.0257,0.5131
+WAWB 04,Spiny-cheeked Honeyeater,500m,1,7,0.1429,0.0257,0.5131
+WAWB 04,Striated Pardalote,500m,2,7,0.2857,0.0822,0.6411
+WAWB 04,Weebill,500m,7,7,1.0,0.6457,1.0
+WAWB 04,Western Gerygone,500m,1,7,0.1429,0.0257,0.5131
+WAWB 04,White-browed Babbler,500m,1,7,0.1429,0.0257,0.5131
+WAWB 04,White-eared Honeyeater,500m,1,7,0.1429,0.0257,0.5131
+WAWB 04,Yellow-throated Miner,500m,1,7,0.1429,0.0257,0.5131
+WAWB 05,Australian Magpie,2ha,1,12,0.0833,0.0149,0.3539
+WAWB 05,Australian Owlet-nightjar,2ha,1,12,0.0833,0.0149,0.3539
+WAWB 05,Australian Raven,2ha,4,12,0.3333,0.1381,0.6094
+WAWB 05,Australian Ringneck,2ha,5,12,0.4167,0.1933,0.6805
+WAWB 05,Chestnut-rumped Thornbill,2ha,6,12,0.5,0.2538,0.7462
+WAWB 05,Common Bronzewing,2ha,2,12,0.1667,0.047,0.448
+WAWB 05,Elegant Parrot,2ha,1,12,0.0833,0.0149,0.3539
+WAWB 05,Galah,2ha,6,12,0.5,0.2538,0.7462
+WAWB 05,Grey Butcherbird,2ha,1,12,0.0833,0.0149,0.3539
+WAWB 05,Grey Fantail,2ha,2,12,0.1667,0.047,0.448
+WAWB 05,Grey Shrike-thrush,2ha,3,12,0.25,0.0889,0.5323
+WAWB 05,Horsfield's Bronze-Cuckoo,2ha,1,12,0.0833,0.0149,0.3539
+WAWB 05,Inland Thornbill,2ha,1,12,0.0833,0.0149,0.3539
+WAWB 05,Pallid Cuckoo,2ha,1,12,0.0833,0.0149,0.3539
+WAWB 05,Pied Butcherbird,2ha,1,12,0.0833,0.0149,0.3539
+WAWB 05,Rainbow Bee-eater,2ha,1,12,0.0833,0.0149,0.3539
+WAWB 05,Red-capped Robin,2ha,6,12,0.5,0.2538,0.7462
+WAWB 05,Rufous Whistler,2ha,2,12,0.1667,0.047,0.448
+WAWB 05,Silvereye,2ha,1,12,0.0833,0.0149,0.3539
+WAWB 05,Singing Honeyeater,2ha,3,12,0.25,0.0889,0.5323
+WAWB 05,Spiny-cheeked Honeyeater,2ha,1,12,0.0833,0.0149,0.3539
+WAWB 05,Striated Pardalote,2ha,5,12,0.4167,0.1933,0.6805
+WAWB 05,Tree Martin,2ha,1,12,0.0833,0.0149,0.3539
+WAWB 05,Varied Sittella,2ha,1,12,0.0833,0.0149,0.3539
+WAWB 05,Weebill,2ha,10,12,0.8333,0.552,0.953
+WAWB 05,Western Gerygone,2ha,4,12,0.3333,0.1381,0.6094
+WAWB 05,White-browed Babbler,2ha,2,12,0.1667,0.047,0.448
+WAWB 05,White-eared Honeyeater,2ha,2,12,0.1667,0.047,0.448
+WAWB 05,White-winged Triller,2ha,1,12,0.0833,0.0149,0.3539
+WAWB 05,Yellow-rumped Thornbill,2ha,4,12,0.3333,0.1381,0.6094
+WAWB 05,Yellow-throated Miner,2ha,1,12,0.0833,0.0149,0.3539
+WAWB 05,Australian Magpie,500m,1,7,0.1429,0.0257,0.5131
+WAWB 05,Australian Owlet-nightjar,500m,1,7,0.1429,0.0257,0.5131
+WAWB 05,Australian Raven,500m,4,7,0.5714,0.2505,0.8418
+WAWB 05,Australian Ringneck,500m,6,7,0.8571,0.4869,0.9743
+WAWB 05,Australian Shelduck,500m,1,7,0.1429,0.0257,0.5131
+WAWB 05,Australian Wood Duck,500m,1,7,0.1429,0.0257,0.5131
+WAWB 05,Black-faced Cuckoo-shrike,500m,1,7,0.1429,0.0257,0.5131
+WAWB 05,Brown Falcon,500m,1,7,0.1429,0.0257,0.5131
+WAWB 05,Brown Honeyeater,500m,1,7,0.1429,0.0257,0.5131
+WAWB 05,Chestnut-rumped Thornbill,500m,2,7,0.2857,0.0822,0.6411
+WAWB 05,Common Bronzewing,500m,2,7,0.2857,0.0822,0.6411
+WAWB 05,Crested Bellbird,500m,1,7,0.1429,0.0257,0.5131
+WAWB 05,Elegant Parrot,500m,2,7,0.2857,0.0822,0.6411
+WAWB 05,Galah,500m,5,7,0.7143,0.3589,0.9178
+WAWB 05,Golden Whistler,500m,1,7,0.1429,0.0257,0.5131
+WAWB 05,Grey Butcherbird,500m,2,7,0.2857,0.0822,0.6411
+WAWB 05,Grey Fantail,500m,2,7,0.2857,0.0822,0.6411
+WAWB 05,Grey Shrike-thrush,500m,5,7,0.7143,0.3589,0.9178
+WAWB 05,Horsfield's Bronze-Cuckoo,500m,2,7,0.2857,0.0822,0.6411
+WAWB 05,Inland Thornbill,500m,2,7,0.2857,0.0822,0.6411
+WAWB 05,Magpie-lark,500m,1,7,0.1429,0.0257,0.5131
+WAWB 05,Pallid Cuckoo,500m,1,7,0.1429,0.0257,0.5131
+WAWB 05,Pied Butcherbird,500m,1,7,0.1429,0.0257,0.5131
+WAWB 05,Red Wattlebird,500m,2,7,0.2857,0.0822,0.6411
+WAWB 05,Red-capped Robin,500m,4,7,0.5714,0.2505,0.8418
+WAWB 05,Rock Dove,500m,1,7,0.1429,0.0257,0.5131
+WAWB 05,Rufous Whistler,500m,2,7,0.2857,0.0822,0.6411
+WAWB 05,Singing Honeyeater,500m,3,7,0.4286,0.1582,0.7495
+WAWB 05,Spiny-cheeked Honeyeater,500m,1,7,0.1429,0.0257,0.5131
+WAWB 05,Striated Pardalote,500m,3,7,0.4286,0.1582,0.7495
+WAWB 05,Varied Sittella,500m,1,7,0.1429,0.0257,0.5131
+WAWB 05,Weebill,500m,6,7,0.8571,0.4869,0.9743
+WAWB 05,Western Gerygone,500m,3,7,0.4286,0.1582,0.7495
+WAWB 05,White-browed Babbler,500m,3,7,0.4286,0.1582,0.7495
+WAWB 05,White-eared Honeyeater,500m,3,7,0.4286,0.1582,0.7495
+WAWB 05,White-winged Triller,500m,1,7,0.1429,0.0257,0.5131
+WAWB 05,Willie Wagtail,500m,2,7,0.2857,0.0822,0.6411
+WAWB 05,Yellow-rumped Thornbill,500m,4,7,0.5714,0.2505,0.8418
+WAWB 05,Yellow-throated Miner,500m,1,7,0.1429,0.0257,0.5131
+WAWB 06,Australian Raven,2ha,9,15,0.6,0.3575,0.8018
+WAWB 06,Australian Ringneck,2ha,10,15,0.6667,0.4171,0.8482
+WAWB 06,Chestnut-rumped Thornbill,2ha,2,15,0.1333,0.0374,0.3788
+WAWB 06,Common Bronzewing,2ha,1,15,0.0667,0.0119,0.2982
+WAWB 06,Crested Bellbird,2ha,2,15,0.1333,0.0374,0.3788
+WAWB 06,Crested Pigeon,2ha,1,15,0.0667,0.0119,0.2982
+WAWB 06,Galah,2ha,13,15,0.8667,0.6212,0.9626
+WAWB 06,Grey Butcherbird,2ha,4,15,0.2667,0.109,0.5195
+WAWB 06,Grey Fantail,2ha,3,15,0.2,0.0705,0.4519
+WAWB 06,Grey Shrike-thrush,2ha,3,15,0.2,0.0705,0.4519
+WAWB 06,Inland Thornbill,2ha,1,15,0.0667,0.0119,0.2982
+WAWB 06,Little Eagle,2ha,1,15,0.0667,0.0119,0.2982
+WAWB 06,Pallid Cuckoo,2ha,1,15,0.0667,0.0119,0.2982
+WAWB 06,Pied Butcherbird,2ha,3,15,0.2,0.0705,0.4519
+WAWB 06,Redthroat,2ha,1,15,0.0667,0.0119,0.2982
+WAWB 06,Regent Parrot,2ha,1,15,0.0667,0.0119,0.2982
+WAWB 06,Rufous Whistler,2ha,1,15,0.0667,0.0119,0.2982
+WAWB 06,Shining Bronze-Cuckoo,2ha,1,15,0.0667,0.0119,0.2982
+WAWB 06,Singing Honeyeater,2ha,2,15,0.1333,0.0374,0.3788
+WAWB 06,Striated Pardalote,2ha,3,15,0.2,0.0705,0.4519
+WAWB 06,Weebill,2ha,7,15,0.4667,0.2481,0.6988
+WAWB 06,White-browed Babbler,2ha,1,15,0.0667,0.0119,0.2982
+WAWB 06,White-eared Honeyeater,2ha,4,15,0.2667,0.109,0.5195
+WAWB 06,White-fronted Honeyeater,2ha,1,15,0.0667,0.0119,0.2982
+WAWB 06,Yellow-throated Miner,2ha,5,15,0.3333,0.1518,0.5829
+WAWB 06,Australian Hobby,500m,1,11,0.0909,0.0162,0.3774
+WAWB 06,Australian Magpie,500m,2,11,0.1818,0.0514,0.477
+WAWB 06,Australian Raven,500m,7,11,0.6364,0.3538,0.8483
+WAWB 06,Australian Ringneck,500m,10,11,0.9091,0.6226,0.9838
+WAWB 06,Black-faced Cuckoo-shrike,500m,1,11,0.0909,0.0162,0.3774
+WAWB 06,Brown Honeyeater,500m,1,11,0.0909,0.0162,0.3774
+WAWB 06,Chestnut-rumped Thornbill,500m,3,11,0.2727,0.0975,0.5657
+WAWB 06,Common Bronzewing,500m,3,11,0.2727,0.0975,0.5657
+WAWB 06,Crested Bellbird,500m,4,11,0.3636,0.1517,0.6462
+WAWB 06,Crested Pigeon,500m,1,11,0.0909,0.0162,0.3774
+WAWB 06,Galah,500m,9,11,0.8182,0.523,0.9486
+WAWB 06,Grey Butcherbird,500m,6,11,0.5455,0.2801,0.7873
+WAWB 06,Grey Fantail,500m,4,11,0.3636,0.1517,0.6462
+WAWB 06,Grey Shrike-thrush,500m,4,11,0.3636,0.1517,0.6462
+WAWB 06,Inland Thornbill,500m,2,11,0.1818,0.0514,0.477
+WAWB 06,Jacky Winter,500m,1,11,0.0909,0.0162,0.3774
+WAWB 06,Little Eagle,500m,1,11,0.0909,0.0162,0.3774
+WAWB 06,Magpie-lark,500m,3,11,0.2727,0.0975,0.5657
+WAWB 06,Mulga Parrot,500m,1,11,0.0909,0.0162,0.3774
+WAWB 06,Pallid Cuckoo,500m,1,11,0.0909,0.0162,0.3774
+WAWB 06,Pied Butcherbird,500m,6,11,0.5455,0.2801,0.7873
+WAWB 06,Rainbow Bee-eater,500m,1,11,0.0909,0.0162,0.3774
+WAWB 06,Red-backed Kingfisher,500m,1,11,0.0909,0.0162,0.3774
+WAWB 06,Red-capped Robin,500m,3,11,0.2727,0.0975,0.5657
+WAWB 06,Redthroat,500m,1,11,0.0909,0.0162,0.3774
+WAWB 06,Regent Parrot,500m,2,11,0.1818,0.0514,0.477
+WAWB 06,Rufous Whistler,500m,2,11,0.1818,0.0514,0.477
+WAWB 06,Shining Bronze-Cuckoo,500m,1,11,0.0909,0.0162,0.3774
+WAWB 06,Silvereye,500m,1,11,0.0909,0.0162,0.3774
+WAWB 06,Singing Honeyeater,500m,1,11,0.0909,0.0162,0.3774
+WAWB 06,Spotted Pardalote,500m,1,11,0.0909,0.0162,0.3774
+WAWB 06,Striated Pardalote,500m,6,11,0.5455,0.2801,0.7873
+WAWB 06,Tree Martin,500m,1,11,0.0909,0.0162,0.3774
+WAWB 06,Weebill,500m,8,11,0.7273,0.4343,0.9025
+WAWB 06,Western Gerygone,500m,1,11,0.0909,0.0162,0.3774
+WAWB 06,Western Yellow Robin,500m,1,11,0.0909,0.0162,0.3774
+WAWB 06,White-browed Babbler,500m,1,11,0.0909,0.0162,0.3774
+WAWB 06,White-eared Honeyeater,500m,5,11,0.4545,0.2127,0.7199
+WAWB 06,Willie Wagtail,500m,1,11,0.0909,0.0162,0.3774
+WAWB 06,Yellow-rumped Thornbill,500m,4,11,0.3636,0.1517,0.6462
+WAWB 06,Yellow-throated Miner,500m,5,11,0.4545,0.2127,0.7199
+WAWB 07,Australian Raven,2ha,4,13,0.3077,0.1268,0.5763
+WAWB 07,Australian Ringneck,2ha,9,13,0.6923,0.4237,0.8732
+WAWB 07,Black-faced Cuckoo-shrike,2ha,1,13,0.0769,0.0137,0.3331
+WAWB 07,Brown Honeyeater,2ha,1,13,0.0769,0.0137,0.3331
+WAWB 07,Chestnut-rumped Thornbill,2ha,8,13,0.6154,0.3552,0.8229
+WAWB 07,Galah,2ha,7,13,0.5385,0.2914,0.7679
+WAWB 07,Grey Butcherbird,2ha,4,13,0.3077,0.1268,0.5763
+WAWB 07,Grey Fantail,2ha,2,13,0.1538,0.0433,0.4224
+WAWB 07,Grey Shrike-thrush,2ha,5,13,0.3846,0.1771,0.6448
+WAWB 07,Inland Thornbill,2ha,1,13,0.0769,0.0137,0.3331
+WAWB 07,Little Corella,2ha,1,13,0.0769,0.0137,0.3331
+WAWB 07,Pied Butcherbird,2ha,1,13,0.0769,0.0137,0.3331
+WAWB 07,Rainbow Bee-eater,2ha,1,13,0.0769,0.0137,0.3331
+WAWB 07,Red Wattlebird,2ha,1,13,0.0769,0.0137,0.3331
+WAWB 07,Red-capped Robin,2ha,4,13,0.3077,0.1268,0.5763
+WAWB 07,Regent Parrot,2ha,1,13,0.0769,0.0137,0.3331
+WAWB 07,Rufous Whistler,2ha,4,13,0.3077,0.1268,0.5763
+WAWB 07,Singing Honeyeater,2ha,3,13,0.2308,0.0818,0.5026
+WAWB 07,Southern Whiteface,2ha,1,13,0.0769,0.0137,0.3331
+WAWB 07,Spiny-cheeked Honeyeater,2ha,3,13,0.2308,0.0818,0.5026
+WAWB 07,Spotted Pardalote,2ha,1,13,0.0769,0.0137,0.3331
+WAWB 07,Striated Pardalote,2ha,6,13,0.4615,0.2321,0.7086
+WAWB 07,Tree Martin,2ha,1,13,0.0769,0.0137,0.3331
+WAWB 07,Weebill,2ha,9,13,0.6923,0.4237,0.8732
+WAWB 07,Western Gerygone,2ha,1,13,0.0769,0.0137,0.3331
+WAWB 07,White-eared Honeyeater,2ha,6,13,0.4615,0.2321,0.7086
+WAWB 07,Yellow-rumped Thornbill,2ha,3,13,0.2308,0.0818,0.5026
+WAWB 07,Yellow-throated Miner,2ha,2,13,0.1538,0.0433,0.4224
+WAWB 07,Australian Raven,500m,3,8,0.375,0.1368,0.6943
+WAWB 07,Australian Ringneck,500m,7,8,0.875,0.5291,0.9776
+WAWB 07,Black-faced Cuckoo-shrike,500m,1,8,0.125,0.0224,0.4709
+WAWB 07,Brown Falcon,500m,1,8,0.125,0.0224,0.4709
+WAWB 07,Brown Honeyeater,500m,1,8,0.125,0.0224,0.4709
+WAWB 07,Chestnut-rumped Thornbill,500m,4,8,0.5,0.2152,0.7848
+WAWB 07,Common Bronzewing,500m,2,8,0.25,0.0715,0.5907
+WAWB 07,Emu,500m,1,8,0.125,0.0224,0.4709
+WAWB 07,Galah,500m,5,8,0.625,0.3057,0.8632
+WAWB 07,Grey Butcherbird,500m,4,8,0.5,0.2152,0.7848
+WAWB 07,Grey Fantail,500m,2,8,0.25,0.0715,0.5907
+WAWB 07,Grey Shrike-thrush,500m,4,8,0.5,0.2152,0.7848
+WAWB 07,Inland Thornbill,500m,3,8,0.375,0.1368,0.6943
+WAWB 07,Little Corella,500m,1,8,0.125,0.0224,0.4709
+WAWB 07,Pied Butcherbird,500m,6,8,0.75,0.4093,0.9285
+WAWB 07,Red Wattlebird,500m,1,8,0.125,0.0224,0.4709
+WAWB 07,Red-capped Robin,500m,6,8,0.75,0.4093,0.9285
+WAWB 07,Regent Parrot,500m,1,8,0.125,0.0224,0.4709
+WAWB 07,Rufous Whistler,500m,6,8,0.75,0.4093,0.9285
+WAWB 07,Singing Honeyeater,500m,5,8,0.625,0.3057,0.8632
+WAWB 07,Southern Whiteface,500m,1,8,0.125,0.0224,0.4709
+WAWB 07,Spiny-cheeked Honeyeater,500m,1,8,0.125,0.0224,0.4709
+WAWB 07,Spotted Pardalote,500m,1,8,0.125,0.0224,0.4709
+WAWB 07,Striated Pardalote,500m,7,8,0.875,0.5291,0.9776
+WAWB 07,Weebill,500m,7,8,0.875,0.5291,0.9776
+WAWB 07,Western Gerygone,500m,1,8,0.125,0.0224,0.4709
+WAWB 07,White-browed Babbler,500m,2,8,0.25,0.0715,0.5907
+WAWB 07,White-eared Honeyeater,500m,5,8,0.625,0.3057,0.8632
+WAWB 07,Yellow-rumped Thornbill,500m,3,8,0.375,0.1368,0.6943
+WAWB 07,Yellow-throated Miner,500m,1,8,0.125,0.0224,0.4709
+WAWB 09,Australian Magpie,2ha,1,14,0.0714,0.0127,0.3147
+WAWB 09,Australian Raven,2ha,3,14,0.2143,0.0757,0.4759
+WAWB 09,Australian Ringneck,2ha,6,14,0.4286,0.2138,0.6741
+WAWB 09,Black-Cockatoo spp,2ha,1,14,0.0714,0.0127,0.3147
+WAWB 09,Brown Honeyeater,2ha,5,14,0.3571,0.1634,0.6124
+WAWB 09,Brown-headed Honeyeater,2ha,1,14,0.0714,0.0127,0.3147
+WAWB 09,Carnaby's Black-Cockatoo,2ha,5,14,0.3571,0.1634,0.6124
+WAWB 09,Corella spp,2ha,1,14,0.0714,0.0127,0.3147
+WAWB 09,Galah,2ha,1,14,0.0714,0.0127,0.3147
+WAWB 09,Grey Fantail,2ha,5,14,0.3571,0.1634,0.6124
+WAWB 09,Grey Shrike-thrush,2ha,4,14,0.2857,0.1172,0.5465
+WAWB 09,Jacky Winter,2ha,4,14,0.2857,0.1172,0.5465
+WAWB 09,Laughing Kookaburra,2ha,2,14,0.1429,0.0401,0.3994
+WAWB 09,Pied Butcherbird,2ha,1,14,0.0714,0.0127,0.3147
+WAWB 09,Rainbow Bee-eater,2ha,1,14,0.0714,0.0127,0.3147
+WAWB 09,Red-capped Robin,2ha,1,14,0.0714,0.0127,0.3147
+WAWB 09,Rufous Whistler,2ha,5,14,0.3571,0.1634,0.6124
+WAWB 09,Scarlet Robin,2ha,4,14,0.2857,0.1172,0.5465
+WAWB 09,Splendid Fairy-wren,2ha,1,14,0.0714,0.0127,0.3147
+WAWB 09,Spotted Pardalote,2ha,2,14,0.1429,0.0401,0.3994
+WAWB 09,Striated Pardalote,2ha,8,14,0.5714,0.3259,0.7862
+WAWB 09,Varied Sittella,2ha,1,14,0.0714,0.0127,0.3147
+WAWB 09,Weebill,2ha,10,14,0.7143,0.4535,0.8828
+WAWB 09,Western Gerygone,2ha,9,14,0.6429,0.3876,0.8366
+WAWB 09,Western Yellow Robin,2ha,1,14,0.0714,0.0127,0.3147
+WAWB 09,White-cheeked Honeyeater,2ha,1,14,0.0714,0.0127,0.3147
+WAWB 09,Yellow-plumed Honeyeater,2ha,3,14,0.2143,0.0757,0.4759
+WAWB 09,Yellow-rumped Thornbill,2ha,1,14,0.0714,0.0127,0.3147
+WAWB 09,Australian Hobby,500m,1,44,0.0227,0.004,0.1181
+WAWB 09,Australian Magpie,500m,31,44,0.7045,0.5578,0.8184
+WAWB 09,Australian Owlet-nightjar,500m,1,44,0.0227,0.004,0.1181
+WAWB 09,Australian Raven,500m,24,44,0.5455,0.4007,0.6829
+WAWB 09,Australian Ringneck,500m,38,44,0.8636,0.7329,0.936
+WAWB 09,Australian Wood Duck,500m,1,44,0.0227,0.004,0.1181
+WAWB 09,Black-faced Cuckoo-shrike,500m,17,44,0.3864,0.2572,0.5338
+WAWB 09,Brown Falcon,500m,2,44,0.0455,0.0126,0.1514
+WAWB 09,Brown Honeyeater,500m,33,44,0.75,0.6056,0.8543
+WAWB 09,Brown-headed Honeyeater,500m,5,44,0.1136,0.0495,0.2398
+WAWB 09,Carnaby's Black-Cockatoo,500m,19,44,0.4318,0.2968,0.5778
+WAWB 09,Common Bronzewing,500m,4,44,0.0909,0.0359,0.2116
+WAWB 09,Corella spp,500m,2,44,0.0455,0.0126,0.1514
+WAWB 09,Dusky Woodswallow,500m,2,44,0.0455,0.0126,0.1514
+WAWB 09,Emu,500m,2,44,0.0455,0.0126,0.1514
+WAWB 09,Galah,500m,13,44,0.2955,0.1816,0.4422
+WAWB 09,Grey Butcherbird,500m,18,44,0.4091,0.2769,0.5559
+WAWB 09,Grey Fantail,500m,19,44,0.4318,0.2968,0.5778
+WAWB 09,Grey Shrike-thrush,500m,28,44,0.6364,0.4887,0.7622
+WAWB 09,Grey Teal,500m,1,44,0.0227,0.004,0.1181
+WAWB 09,Horsfield's Bronze-Cuckoo,500m,2,44,0.0455,0.0126,0.1514
+WAWB 09,Jacky Winter,500m,13,44,0.2955,0.1816,0.4422
+WAWB 09,Laughing Kookaburra,500m,15,44,0.3409,0.2188,0.4886
+WAWB 09,Magpie-lark,500m,1,44,0.0227,0.004,0.1181
+WAWB 09,Mistletoebird,500m,2,44,0.0455,0.0126,0.1514
+WAWB 09,Painted Button-quail,500m,2,44,0.0455,0.0126,0.1514
+WAWB 09,Pied Butcherbird,500m,20,44,0.4545,0.3171,0.5993
+WAWB 09,Rainbow Bee-eater,500m,8,44,0.1818,0.0951,0.3196
+WAWB 09,Red Wattlebird,500m,10,44,0.2273,0.1284,0.3699
+WAWB 09,Red-capped Parrot,500m,8,44,0.1818,0.0951,0.3196
+WAWB 09,Red-capped Robin,500m,1,44,0.0227,0.004,0.1181
+WAWB 09,Rufous Whistler,500m,23,44,0.5227,0.3794,0.6625
+WAWB 09,Sacred Kingfisher,500m,8,44,0.1818,0.0951,0.3196
+WAWB 09,Scarlet Robin,500m,14,44,0.3182,0.2,0.4656
+WAWB 09,Shining Bronze-Cuckoo,500m,6,44,0.1364,0.064,0.2671
+WAWB 09,Singing Honeyeater,500m,4,44,0.0909,0.0359,0.2116
+WAWB 09,Splendid Fairy-wren,500m,15,44,0.3409,0.2188,0.4886
+WAWB 09,Spotted Pardalote,500m,2,44,0.0455,0.0126,0.1514
+WAWB 09,Striated Pardalote,500m,32,44,0.7273,0.5815,0.8365
+WAWB 09,Tawny-crowned Honeyeater,500m,6,44,0.1364,0.064,0.2671
+WAWB 09,Varied Sittella,500m,3,44,0.0682,0.0235,0.1823
+WAWB 09,Wedge-tailed Eagle,500m,3,44,0.0682,0.0235,0.1823
+WAWB 09,Weebill,500m,35,44,0.7955,0.655,0.8885
+WAWB 09,Western Gerygone,500m,36,44,0.8182,0.6804,0.9049
+WAWB 09,Western Spinebill,500m,1,44,0.0227,0.004,0.1181
+WAWB 09,Western Thornbill,500m,3,44,0.0682,0.0235,0.1823
+WAWB 09,White-cheeked Honeyeater,500m,11,44,0.25,0.1457,0.3944
+WAWB 09,White-fronted Honeyeater,500m,2,44,0.0455,0.0126,0.1514
+WAWB 09,White-tailed Black-Cockatoo spp,500m,1,44,0.0227,0.004,0.1181
+WAWB 09,Willie Wagtail,500m,1,44,0.0227,0.004,0.1181
+WAWB 09,Yellow-plumed Honeyeater,500m,11,44,0.25,0.1457,0.3944
+WAWB 09,Yellow-rumped Thornbill,500m,24,44,0.5455,0.4007,0.6829
+WAWB 10,Australian Raven,2ha,2,18,0.1111,0.031,0.328
+WAWB 10,Australian Ringneck,2ha,13,18,0.7222,0.4913,0.875
+WAWB 10,Black-faced Cuckoo-shrike,2ha,1,18,0.0556,0.0099,0.2576
+WAWB 10,Brown Honeyeater,2ha,3,18,0.1667,0.0584,0.3922
+WAWB 10,Brown-headed Honeyeater,2ha,2,18,0.1111,0.031,0.328
+WAWB 10,Carnaby's Black-Cockatoo,2ha,5,18,0.2778,0.125,0.5087
+WAWB 10,Common Bronzewing,2ha,1,18,0.0556,0.0099,0.2576
+WAWB 10,Corella spp,2ha,1,18,0.0556,0.0099,0.2576
+WAWB 10,Elegant Parrot,2ha,5,18,0.2778,0.125,0.5087
+WAWB 10,Galah,2ha,14,18,0.7778,0.5478,0.91
+WAWB 10,Grey Butcherbird,2ha,2,18,0.1111,0.031,0.328
+WAWB 10,Grey Fantail,2ha,8,18,0.4444,0.2456,0.6628
+WAWB 10,Grey Shrike-thrush,2ha,9,18,0.5,0.2903,0.7097
+WAWB 10,Horsfield's Bronze-Cuckoo,2ha,1,18,0.0556,0.0099,0.2576
+WAWB 10,Inland Thornbill,2ha,2,18,0.1111,0.031,0.328
+WAWB 10,Little Corella,2ha,2,18,0.1111,0.031,0.328
+WAWB 10,Pied Butcherbird,2ha,1,18,0.0556,0.0099,0.2576
+WAWB 10,Rainbow Bee-eater,2ha,2,18,0.1111,0.031,0.328
+WAWB 10,Red Wattlebird,2ha,1,18,0.0556,0.0099,0.2576
+WAWB 10,Red-capped Robin,2ha,4,18,0.2222,0.09,0.4522
+WAWB 10,Regent Parrot,2ha,1,18,0.0556,0.0099,0.2576
+WAWB 10,Rufous Whistler,2ha,4,18,0.2222,0.09,0.4522
+WAWB 10,Silvereye,2ha,2,18,0.1111,0.031,0.328
+WAWB 10,Singing Honeyeater,2ha,1,18,0.0556,0.0099,0.2576
+WAWB 10,Spotted Pardalote,2ha,1,18,0.0556,0.0099,0.2576
+WAWB 10,Striated Pardalote,2ha,14,18,0.7778,0.5478,0.91
+WAWB 10,Tree Martin,2ha,6,18,0.3333,0.1628,0.5625
+WAWB 10,Varied Sittella,2ha,1,18,0.0556,0.0099,0.2576
+WAWB 10,Weebill,2ha,12,18,0.6667,0.4375,0.8372
+WAWB 10,Western Corella,2ha,5,18,0.2778,0.125,0.5087
+WAWB 10,Western Gerygone,2ha,1,18,0.0556,0.0099,0.2576
+WAWB 10,White-eared Honeyeater,2ha,6,18,0.3333,0.1628,0.5625
+WAWB 10,Yellow-rumped Thornbill,2ha,1,18,0.0556,0.0099,0.2576
+WAWB 10,Australian Magpie,500m,1,15,0.0667,0.0119,0.2982
+WAWB 10,Australian Owlet-nightjar,500m,1,15,0.0667,0.0119,0.2982
+WAWB 10,Australian Raven,500m,6,15,0.4,0.1982,0.6425
+WAWB 10,Australian Ringneck,500m,11,15,0.7333,0.4805,0.891
+WAWB 10,Australian Shelduck,500m,2,15,0.1333,0.0374,0.3788
+WAWB 10,Black-faced Cuckoo-shrike,500m,2,15,0.1333,0.0374,0.3788
+WAWB 10,Blue-breasted Fairy-wren,500m,2,15,0.1333,0.0374,0.3788
+WAWB 10,Brown Falcon,500m,1,15,0.0667,0.0119,0.2982
+WAWB 10,Brown Honeyeater,500m,4,15,0.2667,0.109,0.5195
+WAWB 10,Brown-headed Honeyeater,500m,3,15,0.2,0.0705,0.4519
+WAWB 10,Carnaby's Black-Cockatoo,500m,7,15,0.4667,0.2481,0.6988
+WAWB 10,Chestnut-rumped Thornbill,500m,4,15,0.2667,0.109,0.5195
+WAWB 10,Common Bronzewing,500m,1,15,0.0667,0.0119,0.2982
+WAWB 10,Elegant Parrot,500m,7,15,0.4667,0.2481,0.6988
+WAWB 10,Fairy Martin,500m,1,15,0.0667,0.0119,0.2982
+WAWB 10,Galah,500m,12,15,0.8,0.5481,0.9295
+WAWB 10,Golden Whistler,500m,2,15,0.1333,0.0374,0.3788
+WAWB 10,Grey Butcherbird,500m,4,15,0.2667,0.109,0.5195
+WAWB 10,Grey Fantail,500m,9,15,0.6,0.3575,0.8018
+WAWB 10,Grey Shrike-thrush,500m,8,15,0.5333,0.3012,0.7519
+WAWB 10,Horsfield's Bronze-Cuckoo,500m,1,15,0.0667,0.0119,0.2982
+WAWB 10,Inland Thornbill,500m,4,15,0.2667,0.109,0.5195
+WAWB 10,Little Corella,500m,4,15,0.2667,0.109,0.5195
+WAWB 10,Little Crow,500m,1,15,0.0667,0.0119,0.2982
+WAWB 10,Nankeen Kestrel,500m,1,15,0.0667,0.0119,0.2982
+WAWB 10,Peregrine Falcon,500m,1,15,0.0667,0.0119,0.2982
+WAWB 10,Pied Butcherbird,500m,1,15,0.0667,0.0119,0.2982
+WAWB 10,Rainbow Bee-eater,500m,1,15,0.0667,0.0119,0.2982
+WAWB 10,Red Wattlebird,500m,2,15,0.1333,0.0374,0.3788
+WAWB 10,Red-capped Robin,500m,10,15,0.6667,0.4171,0.8482
+WAWB 10,Redthroat,500m,1,15,0.0667,0.0119,0.2982
+WAWB 10,Regent Parrot,500m,1,15,0.0667,0.0119,0.2982
+WAWB 10,Rufous Whistler,500m,7,15,0.4667,0.2481,0.6988
+WAWB 10,Sacred Kingfisher,500m,1,15,0.0667,0.0119,0.2982
+WAWB 10,Shining Bronze-Cuckoo,500m,3,15,0.2,0.0705,0.4519
+WAWB 10,Silvereye,500m,4,15,0.2667,0.109,0.5195
+WAWB 10,Singing Honeyeater,500m,3,15,0.2,0.0705,0.4519
+WAWB 10,Spotted Pardalote,500m,2,15,0.1333,0.0374,0.3788
+WAWB 10,Striated Pardalote,500m,13,15,0.8667,0.6212,0.9626
+WAWB 10,Tree Martin,500m,7,15,0.4667,0.2481,0.6988
+WAWB 10,Varied Sittella,500m,1,15,0.0667,0.0119,0.2982
+WAWB 10,Weebill,500m,13,15,0.8667,0.6212,0.9626
+WAWB 10,Western Corella,500m,9,15,0.6,0.3575,0.8018
+WAWB 10,Western Gerygone,500m,2,15,0.1333,0.0374,0.3788
+WAWB 10,Whistling Kite,500m,2,15,0.1333,0.0374,0.3788
+WAWB 10,White-browed Babbler,500m,2,15,0.1333,0.0374,0.3788
+WAWB 10,White-eared Honeyeater,500m,6,15,0.4,0.1982,0.6425
+WAWB 10,White-fronted Honeyeater,500m,1,15,0.0667,0.0119,0.2982
+WAWB 10,White-winged Fairy-wren,500m,1,15,0.0667,0.0119,0.2982
+WAWB 10,Yellow-plumed Honeyeater,500m,1,15,0.0667,0.0119,0.2982
+WAWB 10,Yellow-rumped Thornbill,500m,4,15,0.2667,0.109,0.5195
+WAWB 11,Australian Owlet-nightjar,2ha,1,9,0.1111,0.0199,0.435
+WAWB 11,Australian Raven,2ha,1,9,0.1111,0.0199,0.435
+WAWB 11,Australian Ringneck,2ha,8,9,0.8889,0.565,0.9801
+WAWB 11,Black-faced Woodswallow,2ha,1,9,0.1111,0.0199,0.435
+WAWB 11,Brown Falcon,2ha,1,9,0.1111,0.0199,0.435
+WAWB 11,Brown Honeyeater,2ha,5,9,0.5556,0.2666,0.8112
+WAWB 11,Brown-headed Honeyeater,2ha,1,9,0.1111,0.0199,0.435
+WAWB 11,Chestnut-rumped Thornbill,2ha,6,9,0.6667,0.3542,0.8794
+WAWB 11,Galah,2ha,8,9,0.8889,0.565,0.9801
+WAWB 11,Grey Butcherbird,2ha,1,9,0.1111,0.0199,0.435
+WAWB 11,Grey Fantail,2ha,4,9,0.4444,0.1888,0.7334
+WAWB 11,Grey Shrike-thrush,2ha,3,9,0.3333,0.1206,0.6458
+WAWB 11,Inland Thornbill,2ha,1,9,0.1111,0.0199,0.435
+WAWB 11,Little Eagle,2ha,1,9,0.1111,0.0199,0.435
+WAWB 11,Pallid Cuckoo,2ha,1,9,0.1111,0.0199,0.435
+WAWB 11,Rainbow Bee-eater,2ha,1,9,0.1111,0.0199,0.435
+WAWB 11,Red-capped Robin,2ha,4,9,0.4444,0.1888,0.7334
+WAWB 11,Rufous Whistler,2ha,5,9,0.5556,0.2666,0.8112
+WAWB 11,Singing Honeyeater,2ha,2,9,0.2222,0.0632,0.5474
+WAWB 11,Spiny-cheeked Honeyeater,2ha,4,9,0.4444,0.1888,0.7334
+WAWB 11,Striated Pardalote,2ha,3,9,0.3333,0.1206,0.6458
+WAWB 11,Weebill,2ha,8,9,0.8889,0.565,0.9801
+WAWB 11,Western Gerygone,2ha,1,9,0.1111,0.0199,0.435
+WAWB 11,White-browed Babbler,2ha,1,9,0.1111,0.0199,0.435
+WAWB 11,White-winged Triller,2ha,3,9,0.3333,0.1206,0.6458
+WAWB 11,Willie Wagtail,2ha,2,9,0.2222,0.0632,0.5474
+WAWB 11,Yellow-rumped Thornbill,2ha,4,9,0.4444,0.1888,0.7334
+WAWB 11,Yellow-throated Miner,2ha,1,9,0.1111,0.0199,0.435
+WAWB 11,Zebra Finch,2ha,1,9,0.1111,0.0199,0.435
+WAWB 11,Australian Magpie,500m,1,9,0.1111,0.0199,0.435
+WAWB 11,Australian Raven,500m,5,9,0.5556,0.2666,0.8112
+WAWB 11,Australian Ringneck,500m,8,9,0.8889,0.565,0.9801
+WAWB 11,Australian Wood Duck,500m,1,9,0.1111,0.0199,0.435
+WAWB 11,Black-faced Cuckoo-shrike,500m,2,9,0.2222,0.0632,0.5474
+WAWB 11,Black-faced Woodswallow,500m,2,9,0.2222,0.0632,0.5474
+WAWB 11,Brown Falcon,500m,1,9,0.1111,0.0199,0.435
+WAWB 11,Brown Goshawk,500m,1,9,0.1111,0.0199,0.435
+WAWB 11,Brown Honeyeater,500m,3,9,0.3333,0.1206,0.6458
+WAWB 11,Brown-headed Honeyeater,500m,1,9,0.1111,0.0199,0.435
+WAWB 11,Chestnut-rumped Thornbill,500m,4,9,0.4444,0.1888,0.7334
+WAWB 11,Common Bronzewing,500m,1,9,0.1111,0.0199,0.435
+WAWB 11,Crested Bellbird,500m,2,9,0.2222,0.0632,0.5474
+WAWB 11,Crested Pigeon,500m,1,9,0.1111,0.0199,0.435
+WAWB 11,Galah,500m,8,9,0.8889,0.565,0.9801
+WAWB 11,Grey Butcherbird,500m,1,9,0.1111,0.0199,0.435
+WAWB 11,Grey Fantail,500m,4,9,0.4444,0.1888,0.7334
+WAWB 11,Grey Shrike-thrush,500m,7,9,0.7778,0.4526,0.9368
+WAWB 11,Horsfield's Bronze-Cuckoo,500m,2,9,0.2222,0.0632,0.5474
+WAWB 11,Inland Thornbill,500m,1,9,0.1111,0.0199,0.435
+WAWB 11,Laughing Kookaburra,500m,1,9,0.1111,0.0199,0.435
+WAWB 11,Little Crow,500m,1,9,0.1111,0.0199,0.435
+WAWB 11,Little Eagle,500m,1,9,0.1111,0.0199,0.435
+WAWB 11,Mulga Parrot,500m,2,9,0.2222,0.0632,0.5474
+WAWB 11,Nankeen Kestrel,500m,1,9,0.1111,0.0199,0.435
+WAWB 11,Pallid Cuckoo,500m,3,9,0.3333,0.1206,0.6458
+WAWB 11,Rainbow Bee-eater,500m,1,9,0.1111,0.0199,0.435
+WAWB 11,Red-capped Robin,500m,5,9,0.5556,0.2666,0.8112
+WAWB 11,Rufous Songlark,500m,2,9,0.2222,0.0632,0.5474
+WAWB 11,Rufous Whistler,500m,6,9,0.6667,0.3542,0.8794
+WAWB 11,Singing Honeyeater,500m,5,9,0.5556,0.2666,0.8112
+WAWB 11,Spiny-cheeked Honeyeater,500m,5,9,0.5556,0.2666,0.8112
+WAWB 11,Striated Pardalote,500m,5,9,0.5556,0.2666,0.8112
+WAWB 11,Weebill,500m,7,9,0.7778,0.4526,0.9368
+WAWB 11,Western Gerygone,500m,2,9,0.2222,0.0632,0.5474
+WAWB 11,White-browed Babbler,500m,4,9,0.4444,0.1888,0.7334
+WAWB 11,White-fronted Honeyeater,500m,1,9,0.1111,0.0199,0.435
+WAWB 11,White-winged Triller,500m,3,9,0.3333,0.1206,0.6458
+WAWB 11,Willie Wagtail,500m,3,9,0.3333,0.1206,0.6458
+WAWB 11,Yellow-rumped Thornbill,500m,4,9,0.4444,0.1888,0.7334
+WAWB 11,Yellow-throated Miner,500m,2,9,0.2222,0.0632,0.5474
+WAWB 13,Australian Raven,2ha,1,16,0.0625,0.0111,0.2833
+WAWB 13,Australian Ringneck,2ha,12,16,0.75,0.505,0.8982
+WAWB 13,Black-faced Cuckoo-shrike,2ha,1,16,0.0625,0.0111,0.2833
+WAWB 13,Brown Falcon,2ha,3,16,0.1875,0.0659,0.4301
+WAWB 13,Brown Honeyeater,2ha,1,16,0.0625,0.0111,0.2833
+WAWB 13,Chestnut-rumped Thornbill,2ha,4,16,0.25,0.1018,0.495
+WAWB 13,Galah,2ha,12,16,0.75,0.505,0.8982
+WAWB 13,Grey Butcherbird,2ha,3,16,0.1875,0.0659,0.4301
+WAWB 13,Grey Fantail,2ha,2,16,0.125,0.035,0.3602
+WAWB 13,Grey Shrike-thrush,2ha,4,16,0.25,0.1018,0.495
+WAWB 13,Magpie-lark,2ha,1,16,0.0625,0.0111,0.2833
+WAWB 13,Red-capped Robin,2ha,1,16,0.0625,0.0111,0.2833
+WAWB 13,Rufous Whistler,2ha,4,16,0.25,0.1018,0.495
+WAWB 13,Singing Honeyeater,2ha,2,16,0.125,0.035,0.3602
+WAWB 13,Spotted Pardalote,2ha,1,16,0.0625,0.0111,0.2833
+WAWB 13,Striated Pardalote,2ha,7,16,0.4375,0.231,0.6682
+WAWB 13,Tawny Frogmouth,2ha,1,16,0.0625,0.0111,0.2833
+WAWB 13,Weebill,2ha,11,16,0.6875,0.444,0.8584
+WAWB 13,Yellow-rumped Thornbill,2ha,2,16,0.125,0.035,0.3602
+WAWB 13,Yellow-throated Miner,2ha,2,16,0.125,0.035,0.3602
+WAWB 13,Australian Magpie,500m,3,10,0.3,0.1078,0.6032
+WAWB 13,Australian Raven,500m,5,10,0.5,0.2366,0.7634
+WAWB 13,Australian Ringneck,500m,9,10,0.9,0.5958,0.9821
+WAWB 13,Black-faced Cuckoo-shrike,500m,2,10,0.2,0.0567,0.5098
+WAWB 13,Brown Falcon,500m,3,10,0.3,0.1078,0.6032
+WAWB 13,Brown Honeyeater,500m,2,10,0.2,0.0567,0.5098
+WAWB 13,Brown-headed Honeyeater,500m,1,10,0.1,0.0179,0.4042
+WAWB 13,Chestnut-rumped Thornbill,500m,5,10,0.5,0.2366,0.7634
+WAWB 13,Dusky Woodswallow,500m,1,10,0.1,0.0179,0.4042
+WAWB 13,Galah,500m,9,10,0.9,0.5958,0.9821
+WAWB 13,Grey Butcherbird,500m,6,10,0.6,0.3127,0.8318
+WAWB 13,Grey Fantail,500m,4,10,0.4,0.1682,0.6873
+WAWB 13,Grey Shrike-thrush,500m,3,10,0.3,0.1078,0.6032
+WAWB 13,Horsfield's Bronze-Cuckoo,500m,1,10,0.1,0.0179,0.4042
+WAWB 13,Magpie-lark,500m,1,10,0.1,0.0179,0.4042
+WAWB 13,Mulga Parrot,500m,1,10,0.1,0.0179,0.4042
+WAWB 13,Pied Butcherbird,500m,2,10,0.2,0.0567,0.5098
+WAWB 13,Rainbow Bee-eater,500m,1,10,0.1,0.0179,0.4042
+WAWB 13,Red-capped Robin,500m,3,10,0.3,0.1078,0.6032
+WAWB 13,Rufous Whistler,500m,3,10,0.3,0.1078,0.6032
+WAWB 13,Singing Honeyeater,500m,2,10,0.2,0.0567,0.5098
+WAWB 13,Spiny-cheeked Honeyeater,500m,1,10,0.1,0.0179,0.4042
+WAWB 13,Spotted Pardalote,500m,1,10,0.1,0.0179,0.4042
+WAWB 13,Striated Pardalote,500m,6,10,0.6,0.3127,0.8318
+WAWB 13,Tawny Frogmouth,500m,1,10,0.1,0.0179,0.4042
+WAWB 13,Weebill,500m,8,10,0.8,0.4902,0.9433
+WAWB 13,Western Gerygone,500m,1,10,0.1,0.0179,0.4042
+WAWB 13,White-browed Babbler,500m,1,10,0.1,0.0179,0.4042
+WAWB 13,White-eared Honeyeater,500m,1,10,0.1,0.0179,0.4042
+WAWB 13,Yellow-rumped Thornbill,500m,3,10,0.3,0.1078,0.6032
+WAWB 13,Yellow-throated Miner,500m,4,10,0.4,0.1682,0.6873
+WAWB 14,Australian Magpie,2ha,1,8,0.125,0.0224,0.4709
+WAWB 14,Australian Ringneck,2ha,6,8,0.75,0.4093,0.9285
+WAWB 14,Black-faced Cuckoo-shrike,2ha,1,8,0.125,0.0224,0.4709
+WAWB 14,Brown Honeyeater,2ha,1,8,0.125,0.0224,0.4709
+WAWB 14,Galah,2ha,7,8,0.875,0.5291,0.9776
+WAWB 14,Golden Whistler,2ha,3,8,0.375,0.1368,0.6943
+WAWB 14,Grey Butcherbird,2ha,1,8,0.125,0.0224,0.4709
+WAWB 14,Grey Fantail,2ha,2,8,0.25,0.0715,0.5907
+WAWB 14,Grey Shrike-thrush,2ha,3,8,0.375,0.1368,0.6943
+WAWB 14,Singing Honeyeater,2ha,1,8,0.125,0.0224,0.4709
+WAWB 14,Striated Pardalote,2ha,2,8,0.25,0.0715,0.5907
+WAWB 14,Weebill,2ha,8,8,1.0,0.6756,1.0
+WAWB 14,Western Rosella,2ha,1,8,0.125,0.0224,0.4709
+WAWB 14,White-eared Honeyeater,2ha,7,8,0.875,0.5291,0.9776
+WAWB 14,Yellow-rumped Thornbill,2ha,1,8,0.125,0.0224,0.4709
+WAWB 14,Yellow-throated Miner,2ha,1,8,0.125,0.0224,0.4709
+WAWB 14,Australian Magpie,500m,1,8,0.125,0.0224,0.4709
+WAWB 14,Australian Raven,500m,3,8,0.375,0.1368,0.6943
+WAWB 14,Australian Ringneck,500m,7,8,0.875,0.5291,0.9776
+WAWB 14,Black-faced Cuckoo-shrike,500m,1,8,0.125,0.0224,0.4709
+WAWB 14,Brown Honeyeater,500m,1,8,0.125,0.0224,0.4709
+WAWB 14,Chestnut-rumped Thornbill,500m,2,8,0.25,0.0715,0.5907
+WAWB 14,Common Bronzewing,500m,2,8,0.25,0.0715,0.5907
+WAWB 14,Crested Pigeon,500m,1,8,0.125,0.0224,0.4709
+WAWB 14,Elegant Parrot,500m,1,8,0.125,0.0224,0.4709
+WAWB 14,Galah,500m,7,8,0.875,0.5291,0.9776
+WAWB 14,Gilbert's Whistler,500m,1,8,0.125,0.0224,0.4709
+WAWB 14,Golden Whistler,500m,3,8,0.375,0.1368,0.6943
+WAWB 14,Grey Butcherbird,500m,1,8,0.125,0.0224,0.4709
+WAWB 14,Grey Fantail,500m,4,8,0.5,0.2152,0.7848
+WAWB 14,Grey Shrike-thrush,500m,3,8,0.375,0.1368,0.6943
+WAWB 14,Inland Thornbill,500m,2,8,0.25,0.0715,0.5907
+WAWB 14,Magpie-lark,500m,1,8,0.125,0.0224,0.4709
+WAWB 14,Mistletoebird,500m,1,8,0.125,0.0224,0.4709
+WAWB 14,Nankeen Kestrel,500m,1,8,0.125,0.0224,0.4709
+WAWB 14,Pied Butcherbird,500m,1,8,0.125,0.0224,0.4709
+WAWB 14,Red Wattlebird,500m,1,8,0.125,0.0224,0.4709
+WAWB 14,Red-capped Robin,500m,1,8,0.125,0.0224,0.4709
+WAWB 14,Singing Honeyeater,500m,1,8,0.125,0.0224,0.4709
+WAWB 14,Striated Pardalote,500m,3,8,0.375,0.1368,0.6943
+WAWB 14,Weebill,500m,7,8,0.875,0.5291,0.9776
+WAWB 14,Western Gerygone,500m,1,8,0.125,0.0224,0.4709
+WAWB 14,White-eared Honeyeater,500m,6,8,0.75,0.4093,0.9285
+WAWB 14,Yellow-rumped Thornbill,500m,3,8,0.375,0.1368,0.6943
+WAWB 14,Yellow-throated Miner,500m,1,8,0.125,0.0224,0.4709
+WAWB 15,Australian Magpie,2ha,1,11,0.0909,0.0162,0.3774
+WAWB 15,Australian Raven,2ha,1,11,0.0909,0.0162,0.3774
+WAWB 15,Australian Ringneck,2ha,7,11,0.6364,0.3538,0.8483
+WAWB 15,Blue-breasted Fairy-wren,2ha,1,11,0.0909,0.0162,0.3774
+WAWB 15,Brown Honeyeater,2ha,2,11,0.1818,0.0514,0.477
+WAWB 15,Chestnut-rumped Thornbill,2ha,3,11,0.2727,0.0975,0.5657
+WAWB 15,Common Bronzewing,2ha,2,11,0.1818,0.0514,0.477
+WAWB 15,Crested Pigeon,2ha,1,11,0.0909,0.0162,0.3774
+WAWB 15,Fan-tailed Cuckoo,2ha,1,11,0.0909,0.0162,0.3774
+WAWB 15,Galah,2ha,6,11,0.5455,0.2801,0.7873
+WAWB 15,Grey Butcherbird,2ha,2,11,0.1818,0.0514,0.477
+WAWB 15,Grey Currawong,2ha,1,11,0.0909,0.0162,0.3774
+WAWB 15,Grey Fantail,2ha,3,11,0.2727,0.0975,0.5657
+WAWB 15,Inland Thornbill,2ha,2,11,0.1818,0.0514,0.477
+WAWB 15,Little Eagle,2ha,1,11,0.0909,0.0162,0.3774
+WAWB 15,Red Wattlebird,2ha,3,11,0.2727,0.0975,0.5657
+WAWB 15,Red-capped Robin,2ha,2,11,0.1818,0.0514,0.477
+WAWB 15,Rufous Whistler,2ha,1,11,0.0909,0.0162,0.3774
+WAWB 15,Silvereye,2ha,1,11,0.0909,0.0162,0.3774
+WAWB 15,Striated Pardalote,2ha,4,11,0.3636,0.1517,0.6462
+WAWB 15,Wedge-tailed Eagle,2ha,2,11,0.1818,0.0514,0.477
+WAWB 15,Weebill,2ha,9,11,0.8182,0.523,0.9486
+WAWB 15,White-eared Honeyeater,2ha,3,11,0.2727,0.0975,0.5657
+WAWB 15,Yellow-rumped Thornbill,2ha,2,11,0.1818,0.0514,0.477
+WAWB 15,Yellow-throated Miner,2ha,1,11,0.0909,0.0162,0.3774
+WAWB 15,Australian Magpie,500m,3,9,0.3333,0.1206,0.6458
+WAWB 15,Australian Raven,500m,2,9,0.2222,0.0632,0.5474
+WAWB 15,Australian Ringneck,500m,7,9,0.7778,0.4526,0.9368
+WAWB 15,Black-faced Cuckoo-shrike,500m,1,9,0.1111,0.0199,0.435
+WAWB 15,Chestnut-rumped Thornbill,500m,3,9,0.3333,0.1206,0.6458
+WAWB 15,Common Bronzewing,500m,1,9,0.1111,0.0199,0.435
+WAWB 15,Elegant Parrot,500m,1,9,0.1111,0.0199,0.435
+WAWB 15,Galah,500m,8,9,0.8889,0.565,0.9801
+WAWB 15,Grey Butcherbird,500m,3,9,0.3333,0.1206,0.6458
+WAWB 15,Grey Currawong,500m,2,9,0.2222,0.0632,0.5474
+WAWB 15,Grey Fantail,500m,3,9,0.3333,0.1206,0.6458
+WAWB 15,Grey Shrike-thrush,500m,1,9,0.1111,0.0199,0.435
+WAWB 15,Inland Thornbill,500m,1,9,0.1111,0.0199,0.435
+WAWB 15,Jacky Winter,500m,1,9,0.1111,0.0199,0.435
+WAWB 15,Mulga Parrot,500m,1,9,0.1111,0.0199,0.435
+WAWB 15,Pallid Cuckoo,500m,1,9,0.1111,0.0199,0.435
+WAWB 15,Rainbow Bee-eater,500m,1,9,0.1111,0.0199,0.435
+WAWB 15,Red Wattlebird,500m,5,9,0.5556,0.2666,0.8112
+WAWB 15,Red-capped Robin,500m,3,9,0.3333,0.1206,0.6458
+WAWB 15,Rufous Whistler,500m,2,9,0.2222,0.0632,0.5474
+WAWB 15,Striated Pardalote,500m,4,9,0.4444,0.1888,0.7334
+WAWB 15,Wedge-tailed Eagle,500m,1,9,0.1111,0.0199,0.435
+WAWB 15,Weebill,500m,6,9,0.6667,0.3542,0.8794
+WAWB 15,Western Rosella,500m,1,9,0.1111,0.0199,0.435
+WAWB 15,White-browed Babbler,500m,1,9,0.1111,0.0199,0.435
+WAWB 15,White-eared Honeyeater,500m,1,9,0.1111,0.0199,0.435
+WAWB 15,Yellow-rumped Thornbill,500m,1,9,0.1111,0.0199,0.435
+WAWB 16,Australian Ringneck,2ha,3,11,0.2727,0.0975,0.5657
+WAWB 16,Black-faced Cuckoo-shrike,2ha,1,11,0.0909,0.0162,0.3774
+WAWB 16,Brown Honeyeater,2ha,2,11,0.1818,0.0514,0.477
+WAWB 16,Brown-headed Honeyeater,2ha,1,11,0.0909,0.0162,0.3774
+WAWB 16,Chestnut-rumped Thornbill,2ha,1,11,0.0909,0.0162,0.3774
+WAWB 16,Galah,2ha,3,11,0.2727,0.0975,0.5657
+WAWB 16,Golden Whistler,2ha,2,11,0.1818,0.0514,0.477
+WAWB 16,Grey Currawong,2ha,1,11,0.0909,0.0162,0.3774
+WAWB 16,Grey Fantail,2ha,2,11,0.1818,0.0514,0.477
+WAWB 16,Grey Shrike-thrush,2ha,3,11,0.2727,0.0975,0.5657
+WAWB 16,Red Wattlebird,2ha,2,11,0.1818,0.0514,0.477
+WAWB 16,Rufous Whistler,2ha,1,11,0.0909,0.0162,0.3774
+WAWB 16,Singing Honeyeater,2ha,1,11,0.0909,0.0162,0.3774
+WAWB 16,Southern Scrub-robin,2ha,1,11,0.0909,0.0162,0.3774
+WAWB 16,Wedge-tailed Eagle,2ha,1,11,0.0909,0.0162,0.3774
+WAWB 16,Weebill,2ha,9,11,0.8182,0.523,0.9486
+WAWB 16,White-eared Honeyeater,2ha,8,11,0.7273,0.4343,0.9025
+WAWB 16,Australian Raven,500m,2,7,0.2857,0.0822,0.6411
+WAWB 16,Australian Ringneck,500m,4,7,0.5714,0.2505,0.8418
+WAWB 16,Brown Falcon,500m,1,7,0.1429,0.0257,0.5131
+WAWB 16,Brown Honeyeater,500m,3,7,0.4286,0.1582,0.7495
+WAWB 16,Brown-headed Honeyeater,500m,1,7,0.1429,0.0257,0.5131
+WAWB 16,Chestnut-rumped Thornbill,500m,1,7,0.1429,0.0257,0.5131
+WAWB 16,Common Bronzewing,500m,1,7,0.1429,0.0257,0.5131
+WAWB 16,Emu,500m,1,7,0.1429,0.0257,0.5131
+WAWB 16,Galah,500m,3,7,0.4286,0.1582,0.7495
+WAWB 16,Golden Whistler,500m,1,7,0.1429,0.0257,0.5131
+WAWB 16,Grey Currawong,500m,3,7,0.4286,0.1582,0.7495
+WAWB 16,Grey Shrike-thrush,500m,3,7,0.4286,0.1582,0.7495
+WAWB 16,Inland Thornbill,500m,1,7,0.1429,0.0257,0.5131
+WAWB 16,Pied Honeyeater,500m,1,7,0.1429,0.0257,0.5131
+WAWB 16,Red Wattlebird,500m,2,7,0.2857,0.0822,0.6411
+WAWB 16,Rufous Whistler,500m,1,7,0.1429,0.0257,0.5131
+WAWB 16,Southern Scrub-robin,500m,1,7,0.1429,0.0257,0.5131
+WAWB 16,Spotted Pardalote,500m,1,7,0.1429,0.0257,0.5131
+WAWB 16,Weebill,500m,7,7,1.0,0.6457,1.0
+WAWB 16,Western Yellow Robin,500m,2,7,0.2857,0.0822,0.6411
+WAWB 16,White-eared Honeyeater,500m,4,7,0.5714,0.2505,0.8418
+WAWB 17,Australian Raven,2ha,2,9,0.2222,0.0632,0.5474
+WAWB 17,Australian Ringneck,2ha,2,9,0.2222,0.0632,0.5474
+WAWB 17,Brown Honeyeater,2ha,1,9,0.1111,0.0199,0.435
+WAWB 17,Common Bronzewing,2ha,1,9,0.1111,0.0199,0.435
+WAWB 17,Galah,2ha,4,9,0.4444,0.1888,0.7334
+WAWB 17,Golden Whistler,2ha,1,9,0.1111,0.0199,0.435
+WAWB 17,Grey Currawong,2ha,1,9,0.1111,0.0199,0.435
+WAWB 17,Grey Fantail,2ha,1,9,0.1111,0.0199,0.435
+WAWB 17,Grey Shrike-thrush,2ha,2,9,0.2222,0.0632,0.5474
+WAWB 17,Red Wattlebird,2ha,2,9,0.2222,0.0632,0.5474
+WAWB 17,Rufous Whistler,2ha,1,9,0.1111,0.0199,0.435
+WAWB 17,Striated Pardalote,2ha,2,9,0.2222,0.0632,0.5474
+WAWB 17,Weebill,2ha,7,9,0.7778,0.4526,0.9368
+WAWB 17,White-cheeked Honeyeater,2ha,1,9,0.1111,0.0199,0.435
+WAWB 17,White-eared Honeyeater,2ha,2,9,0.2222,0.0632,0.5474
+WAWB 17,Australian Raven,500m,3,7,0.4286,0.1582,0.7495
+WAWB 17,Australian Ringneck,500m,4,7,0.5714,0.2505,0.8418
+WAWB 17,Black-faced Cuckoo-shrike,500m,1,7,0.1429,0.0257,0.5131
+WAWB 17,Brown Goshawk,500m,1,7,0.1429,0.0257,0.5131
+WAWB 17,Chestnut-rumped Thornbill,500m,1,7,0.1429,0.0257,0.5131
+WAWB 17,Common Bronzewing,500m,1,7,0.1429,0.0257,0.5131
+WAWB 17,Galah,500m,6,7,0.8571,0.4869,0.9743
+WAWB 17,Golden Whistler,500m,1,7,0.1429,0.0257,0.5131
+WAWB 17,Grey Currawong,500m,4,7,0.5714,0.2505,0.8418
+WAWB 17,Grey Shrike-thrush,500m,2,7,0.2857,0.0822,0.6411
+WAWB 17,Red Wattlebird,500m,1,7,0.1429,0.0257,0.5131
+WAWB 17,Red-capped Robin,500m,2,7,0.2857,0.0822,0.6411
+WAWB 17,Rufous Whistler,500m,1,7,0.1429,0.0257,0.5131
+WAWB 17,Striated Pardalote,500m,3,7,0.4286,0.1582,0.7495
+WAWB 17,Weebill,500m,6,7,0.8571,0.4869,0.9743
+WAWB 17,Western Yellow Robin,500m,1,7,0.1429,0.0257,0.5131
+WAWB 17,White-eared Honeyeater,500m,3,7,0.4286,0.1582,0.7495
+WAWB 18,Australian Ringneck,2ha,3,14,0.2143,0.0757,0.4759
+WAWB 18,Blue-breasted Fairy-wren,2ha,1,14,0.0714,0.0127,0.3147
+WAWB 18,Brown Honeyeater,2ha,6,14,0.4286,0.2138,0.6741
+WAWB 18,Brown-headed Honeyeater,2ha,5,14,0.3571,0.1634,0.6124
+WAWB 18,Emu,2ha,1,14,0.0714,0.0127,0.3147
+WAWB 18,Golden Whistler,2ha,2,14,0.1429,0.0401,0.3994
+WAWB 18,Grey Butcherbird,2ha,3,14,0.2143,0.0757,0.4759
+WAWB 18,Grey Fantail,2ha,1,14,0.0714,0.0127,0.3147
+WAWB 18,Grey Shrike-thrush,2ha,3,14,0.2143,0.0757,0.4759
+WAWB 18,Inland Thornbill,2ha,3,14,0.2143,0.0757,0.4759
+WAWB 18,Jacky Winter,2ha,1,14,0.0714,0.0127,0.3147
+WAWB 18,Purple-gaped Honeyeater,2ha,1,14,0.0714,0.0127,0.3147
+WAWB 18,Red Wattlebird,2ha,3,14,0.2143,0.0757,0.4759
+WAWB 18,Rufous Whistler,2ha,1,14,0.0714,0.0127,0.3147
+WAWB 18,Silvereye,2ha,1,14,0.0714,0.0127,0.3147
+WAWB 18,Singing Honeyeater,2ha,1,14,0.0714,0.0127,0.3147
+WAWB 18,Striated Pardalote,2ha,2,14,0.1429,0.0401,0.3994
+WAWB 18,Varied Sittella,2ha,1,14,0.0714,0.0127,0.3147
+WAWB 18,Weebill,2ha,13,14,0.9286,0.6853,0.9873
+WAWB 18,White-browed Babbler,2ha,2,14,0.1429,0.0401,0.3994
+WAWB 18,White-eared Honeyeater,2ha,4,14,0.2857,0.1172,0.5465
+WAWB 18,Australian Owlet-nightjar,500m,2,14,0.1429,0.0401,0.3994
+WAWB 18,Australian Raven,500m,4,14,0.2857,0.1172,0.5465
+WAWB 18,Australian Ringneck,500m,8,14,0.5714,0.3259,0.7862
+WAWB 18,Brown Falcon,500m,3,14,0.2143,0.0757,0.4759
+WAWB 18,Brown Honeyeater,500m,8,14,0.5714,0.3259,0.7862
+WAWB 18,Brown-headed Honeyeater,500m,6,14,0.4286,0.2138,0.6741
+WAWB 18,Carnaby's Black-Cockatoo,500m,1,14,0.0714,0.0127,0.3147
+WAWB 18,Crested Bellbird,500m,1,14,0.0714,0.0127,0.3147
+WAWB 18,Galah,500m,2,14,0.1429,0.0401,0.3994
+WAWB 18,Golden Whistler,500m,4,14,0.2857,0.1172,0.5465
+WAWB 18,Grey Butcherbird,500m,3,14,0.2143,0.0757,0.4759
+WAWB 18,Grey Currawong,500m,4,14,0.2857,0.1172,0.5465
+WAWB 18,Grey Fantail,500m,1,14,0.0714,0.0127,0.3147
+WAWB 18,Grey Shrike-thrush,500m,6,14,0.4286,0.2138,0.6741
+WAWB 18,Horsfield's Bronze-Cuckoo,500m,1,14,0.0714,0.0127,0.3147
+WAWB 18,Inland Thornbill,500m,9,14,0.6429,0.3876,0.8366
+WAWB 18,Jacky Winter,500m,1,14,0.0714,0.0127,0.3147
+WAWB 18,Purple-gaped Honeyeater,500m,5,14,0.3571,0.1634,0.6124
+WAWB 18,Red Wattlebird,500m,2,14,0.1429,0.0401,0.3994
+WAWB 18,Red-capped Robin,500m,2,14,0.1429,0.0401,0.3994
+WAWB 18,Shining Bronze-Cuckoo,500m,2,14,0.1429,0.0401,0.3994
+WAWB 18,Shy Heathwren,500m,2,14,0.1429,0.0401,0.3994
+WAWB 18,Singing Honeyeater,500m,2,14,0.1429,0.0401,0.3994
+WAWB 18,Southern Scrub-robin,500m,3,14,0.2143,0.0757,0.4759
+WAWB 18,Spotted Nightjar,500m,1,14,0.0714,0.0127,0.3147
+WAWB 18,Striated Pardalote,500m,5,14,0.3571,0.1634,0.6124
+WAWB 18,Tawny Frogmouth,500m,1,14,0.0714,0.0127,0.3147
+WAWB 18,Varied Sittella,500m,1,14,0.0714,0.0127,0.3147
+WAWB 18,Wedge-tailed Eagle,500m,2,14,0.1429,0.0401,0.3994
+WAWB 18,Weebill,500m,11,14,0.7857,0.5241,0.9243
+WAWB 18,Western Yellow Robin,500m,3,14,0.2143,0.0757,0.4759
+WAWB 18,White-browed Babbler,500m,4,14,0.2857,0.1172,0.5465
+WAWB 18,White-browed Scrubwren,500m,1,14,0.0714,0.0127,0.3147
+WAWB 18,White-eared Honeyeater,500m,7,14,0.5,0.268,0.732
+WAWB 18,Yellow-throated Miner,500m,1,14,0.0714,0.0127,0.3147
+WAWB 19,Australian Magpie,2ha,1,9,0.1111,0.0199,0.435
+WAWB 19,Australian Raven,2ha,3,9,0.3333,0.1206,0.6458
+WAWB 19,Australian Ringneck,2ha,3,9,0.3333,0.1206,0.6458
+WAWB 19,Brown Honeyeater,2ha,2,9,0.2222,0.0632,0.5474
+WAWB 19,Common Bronzewing,2ha,1,9,0.1111,0.0199,0.435
+WAWB 19,Emu,2ha,1,9,0.1111,0.0199,0.435
+WAWB 19,Galah,2ha,1,9,0.1111,0.0199,0.435
+WAWB 19,Grey Currawong,2ha,2,9,0.2222,0.0632,0.5474
+WAWB 19,Red Wattlebird,2ha,2,9,0.2222,0.0632,0.5474
+WAWB 19,Red-capped Robin,2ha,1,9,0.1111,0.0199,0.435
+WAWB 19,Striated Pardalote,2ha,2,9,0.2222,0.0632,0.5474
+WAWB 19,Varied Sittella,2ha,1,9,0.1111,0.0199,0.435
+WAWB 19,Weebill,2ha,9,9,1.0,0.7008,1.0
+WAWB 19,Western Yellow Robin,2ha,1,9,0.1111,0.0199,0.435
+WAWB 19,White-browed Babbler,2ha,1,9,0.1111,0.0199,0.435
+WAWB 19,White-eared Honeyeater,2ha,4,9,0.4444,0.1888,0.7334
+WAWB 19,Australian Magpie,500m,3,6,0.5,0.1876,0.8124
+WAWB 19,Australian Raven,500m,3,6,0.5,0.1876,0.8124
+WAWB 19,Australian Ringneck,500m,3,6,0.5,0.1876,0.8124
+WAWB 19,Brown Honeyeater,500m,2,6,0.3333,0.0968,0.7
+WAWB 19,Brown-headed Honeyeater,500m,1,6,0.1667,0.0301,0.5635
+WAWB 19,Common Bronzewing,500m,1,6,0.1667,0.0301,0.5635
+WAWB 19,Crested Pigeon,500m,1,6,0.1667,0.0301,0.5635
+WAWB 19,Galah,500m,1,6,0.1667,0.0301,0.5635
+WAWB 19,Grey Currawong,500m,2,6,0.3333,0.0968,0.7
+WAWB 19,Magpie-lark,500m,1,6,0.1667,0.0301,0.5635
+WAWB 19,Red Wattlebird,500m,3,6,0.5,0.1876,0.8124
+WAWB 19,Red-capped Robin,500m,1,6,0.1667,0.0301,0.5635
+WAWB 19,Rufous Whistler,500m,1,6,0.1667,0.0301,0.5635
+WAWB 19,Singing Honeyeater,500m,1,6,0.1667,0.0301,0.5635
+WAWB 19,Striated Pardalote,500m,1,6,0.1667,0.0301,0.5635
+WAWB 19,Varied Sittella,500m,1,6,0.1667,0.0301,0.5635
+WAWB 19,Weebill,500m,6,6,1.0,0.6097,1.0
+WAWB 19,Western Yellow Robin,500m,1,6,0.1667,0.0301,0.5635
+WAWB 19,White-browed Babbler,500m,1,6,0.1667,0.0301,0.5635
+WAWB 19,White-eared Honeyeater,500m,3,6,0.5,0.1876,0.8124
+WAWB 19,Yellow-rumped Thornbill,500m,2,6,0.3333,0.0968,0.7
+WAWB 19,Yellow-throated Miner,500m,1,6,0.1667,0.0301,0.5635
