@@ -2,8 +2,16 @@
 
 Scripted (geopandas/networkx/numba) prototype of Maris Lauva's "Accessible Bush model and Connectivity Simulator" (`docs/`), as a cross-check on the QGIS build. Preliminary; guild parameters are placeholders.
 
-## Reports (reports/*.pdf)
-01 patch model · 02 graph connectivity (placeholder kernels) · 03 simulator + weak validation · **04 literature evidence** · **05 connectivity with literature gap tolerances**
+## Reports (PDF)
+| # | Report | Content |
+|---|---|---|
+| 01 | [Patch model](reports/01_patch_model.pdf) | DPIRD native vegetation → patches, havens, site snapping |
+| 02 | [Connectivity graph](reports/02_connectivity_graph.pdf) | Placeholder-kernel graph, best routes, stepping stones, sensitivity |
+| 03 | [Simulator & validation](reports/03_simulator_validation.pdf) | Monte Carlo trip simulator vs analytic; weak check against survey data |
+| 04 | [Literature evidence](reports/04_literature_evidence.pdf) | Dispersal/gap-tolerance evidence by species, parameter classes, coverage |
+| 05 | [Literature-informed connectivity](reports/05_literature_informed_connectivity.pdf) | Connectivity re-run with published gap tolerances |
+
+All preliminary; guild/class assignments are provisional and need expert review.
 
 ## Key finding from the literature review
 The brief's simulator has a Wheatbelt precedent: Brooker, Brooker & Cale (1999) SEDS, calibrated on banded birds near Kellerberrin (gap tolerance ~60 m Blue-breasted Fairy-wren, >=270 m White-browed Babbler); Huggett et al. (2004) applied it at Buntine-Marchagee (60/120 m). See `literature/references.md`.
@@ -21,3 +29,6 @@ The brief's simulator has a Wheatbelt precedent: Brooker, Brooker & Cale (1999) 
 
 ## Run
 `uv sync && scripts/build_report.sh notebooks/01_patch_model.py` (then 02, 03). First run builds cached parquet in `data/interim/` (~2 min for 8 km gap edges).
+
+## Literature
+Third-party full texts are **not** redistributed in this repo (`literature/{pdf,html,text,abstracts}` are git-ignored). `literature/references.md` lists every source and `literature/dispersal_evidence.csv` holds short verbatim quotes with source keys. To rebuild the local copies of the open-access items: `scripts/fetch_all_literature.sh && uv run python scripts/make_evidence.py` (paywalled items are abstract-only).
